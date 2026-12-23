@@ -7,6 +7,7 @@ Copyright © 2026 ClawHunt 原创题面组（"溪山访客中心 · 建筑漫游
 - `brief.md`、`rubric.md`、`README.md`、`docs/*.md`、`SOURCES.md` 等文字；
 - `input/` 下的全部设计图纸、数据与说明；
 - `docs/images/` 下的渲染截图、测试截图、图纸 PNG 预览；
+- `samples/tea-pavilion/` 下的独立能力样例文档、截图与测试记录（其代码同样以 MIT 许可）；
 - 由 `src/textures.js` 与 `src/scene.js` 程序化生成的贴图、几何与渲染结果的公开副本；
 - 项目中由作者原创且未另行声明为 MIT 代码的其它作品。
 

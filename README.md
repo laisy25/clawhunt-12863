@@ -23,8 +23,20 @@
 
 - [docs/verification.md](docs/verification.md)：复现命令、实测结果、已知边界。
 - [docs/test-report.json](docs/test-report.json)：E2E 39 项检查的机器可读记录。
+- [MANIFEST.sha256](MANIFEST.sha256)：除 `node_modules/`、`dist/`、`.git/` 外的仓库文件 SHA-256 清单，便于定标/交付时对照。
 - [SOURCES.md](SOURCES.md)：素材、代码、依赖的来源与许可证说明。
 - [LICENSE](LICENSE)（MIT，代码）与 [ASSETS-LICENSE.md](ASSETS-LICENSE.md)（CC BY 4.0，文本/图纸/截图/数据）。
+
+### 相关作品：独立能力样例（不属于四件套）
+
+为响应竞标材料中“相关作品/过往项目”，另附一个与本题隔离的独立样例 **[半亩茶亭](samples/tea-pavilion/README.md)**：单页 Three.js，双坡屋面 + 月洞照壁 + 水镜 + 茶席，支持 07–18 时日照、屋顶显示/隐藏与视角复位；全部几何/贴图/测试独立于 `src/` 与 `brief.md`。它在本单新增，**不冒充历史项目**，用于证明作者能独立完成一个可运行、可截图的 3D 建筑小品。
+
+![半亩茶亭](samples/tea-pavilion/screenshot.png)
+
+```powershell
+npm run sample:dev     # http://127.0.0.1:5180/
+npm run sample:test    # 13 项自检；报告 samples/tea-pavilion/test-report.json
+```
 
 ---
 
@@ -80,7 +92,7 @@ npm run check       # 上面两步 + 重新 build
 - **可交互的三维**：自由漫游有 AABB 碰撞、坡道高度函数、0.9 m 高差前后场地连续行走；总览用 OrbitControls；导览是带黑场切镜的 8 段镜头；日晷为教学化太阳轨迹（非日照分析）。
 - **剖切不是简单隐藏屋顶**：使用本地裁剪平面，只裁剪建筑材质；墙段与剖切面相交处生成切面盖板，避免“空心墙”破绽。玻璃、水面与景观保持不裁剪。
 - **规模控制**：静态网格按“材质 + 投射/接收阴影”合并（777 个原网格合成 39 组），实例化草/树/灌木；参考场景仅 **151 draw calls / 50,438 triangles**（1440×900，总览，未开标签/剖切）。
-- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 133 ms，随设备波动）。
+- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 184 ms，随设备波动）。
 - **真实走过的验收**：E2E 让浏览器按住 `Shift+W` 从 z=20.6 一直走到 z=-5.55（大厅北墙），确认坡道、月拱门、入口玻璃门、室内地坪与墙面碰撞形成连续可行路线；继续按键位置不再变化。这是按钮级截图之外的真实输入测试。
 
 更完整的空间/技术说明见 [docs/architecture.md](docs/architecture.md)。
@@ -97,11 +109,12 @@ npm run check       # 上面两步 + 重新 build
 | `npm run test:e2e` | **39/39 PASS** |
 | 控制台 error / 未捕获页面异常 / 外部网络请求 | 0 / 0 / 0 |
 | 到达点 → 大厅北墙真实按键行走 | z 20.60 → -5.55，随后被墙挡住 |
-| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，133 ms |
+| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，184 ms |
 | 渲染预算 | 151 draw calls；50,438 triangles；133 geometries；20 textures |
 | 生产包体积 | JS 168.63 KB gzip + CSS 3.56 KB gzip（Vite 报告） |
 | 移动端 390×844 | 无横向溢出；触摸方向键与底部控制条不重叠；竖屏总览自动拉远 |
 | 导览 0:45 / 1:30 的段落与时长 | 第 5 段「主题展厅」；总长 90 秒，末帧 0:00 重播按钮 |
+| 独立能力样例「半亩茶亭」自检 | **13/13 PASS**；143 draw calls / 7,250 triangles；0 外部请求（samples/tea-pavilion/test-report.json） |
 
 截图：
 
@@ -141,6 +154,7 @@ npm run check       # 上面两步 + 重新 build
 - 未随仓库分发字体文件；页面用 `Songti SC / SimSun / Microsoft YaHei / Segoe UI` 等系统字体栈。截图中包含这些字体的字形栅格，但字形本身不在本项目授权范围内。
 - 运行依赖：Three.js 0.180（MIT）、Vite 7.1（MIT）、Playwright-core 1.56（Apache-2.0，开发/测试用）。详见 [SOURCES.md](SOURCES.md)。
 - 这是“建筑漫游 Visual Coding 题面 + 参考实现”，不是施工图、结构/机电设计或专业日照报告。所有空间坐标为原创设定；替换为真实项目前需另行复核规范与场地条件。
+- 来源口径：本项目是原创虚构题，**不是真实委托脱敏，也不是已建成/在建项目**；它按真实公共建筑设计流程与常见无障碍实践尺度编制。若买方把“来自真实委托脱敏/真实项目”作为字面硬性准入条件，本项目不满足该条件；我们不会伪造出处或把本题冒充为真实工程。其余来源、许可与数据合规逐项可查，见 [SOURCES.md](SOURCES.md)。
 
 ---
 
@@ -157,6 +171,7 @@ project/
   index.html, src/         # 参考实现（Three.js）
   scripts/                 # 图纸生成、E2E
   tests/                   # Node 数据测试
+  samples/tea-pavilion/    # 独立能力样例（不属四件套）
   docs/                    # 架构、验证、测试报告、截图
   package.json, package-lock.json, vite.config.js
   LICENSE, ASSETS-LICENSE.md, SOURCES.md

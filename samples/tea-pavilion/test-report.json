@@ -1,0 +1,116 @@
+{
+  "name": "半亩茶亭（独立能力样例）",
+  "runAt": "2026-12-23T19:53:54.985Z",
+  "environment": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "chromeVersion": "159.0.8154.113"
+  },
+  "checks": [
+    {
+      "name": "能力样例页面 HTTP 200",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "页面标题正确",
+      "pass": true,
+      "detail": "半亩茶亭 · 建筑小品"
+    },
+    {
+      "name": "初始状态为 10:30、屋顶可见",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "独立样例渲染预算：calls ≤ 160",
+      "pass": true,
+      "detail": "calls=143"
+    },
+    {
+      "name": "独立样例三角面 ≤ 120 000",
+      "pass": true,
+      "detail": "triangles=7250"
+    },
+    {
+      "name": "WebGL2 正常运行",
+      "pass": true,
+      "detail": "webgl2"
+    },
+    {
+      "name": "无外部资源请求",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "滚轮缩放有效",
+      "pass": true,
+      "detail": "19.40 → 15.40"
+    },
+    {
+      "name": "日照滑杆到 16:30",
+      "pass": true,
+      "detail": "16:30"
+    },
+    {
+      "name": "屋顶可隐藏/显示",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "屋顶可恢复",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "页面无未捕获异常",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "控制台无 error 日志",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "metrics": {
+    "initial": {
+      "hour": 10.5,
+      "roofVisible": true,
+      "camera": [
+        10.599999999999994,
+        6.799999999999999,
+        14.59999999999999
+      ],
+      "target": [
+        0,
+        2.25,
+        -1
+      ],
+      "fov": 43
+    },
+    "render": {
+      "ready": true,
+      "calls": 143,
+      "triangles": 7250,
+      "geometries": 133,
+      "textures": 8,
+      "webgl": "webgl2"
+    }
+  },
+  "artifacts": [
+    "samples/tea-pavilion/screenshot.png",
+    "samples/tea-pavilion/screenshot-open.png"
+  ],
+  "errors": {
+    "pageErrors": [],
+    "consoleErrors": [],
+    "external": []
+  },
+  "passed": 13,
+  "failed": 0,
+  "total": 13,
+  "ok": true,
+  "finishedAt": "2026-12-23T19:54:03.691Z"
+}

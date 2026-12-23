@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#1a241d" />
+    <title>半亩茶亭 · 建筑小品</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <div id="scene" aria-label="半亩茶亭三维场景"></div>
+
+    <header class="topbar">
+      <div class="brand">
+        <span class="mark" aria-hidden="true">亭</span>
+        <div>
+          <strong>半亩茶亭</strong>
+          <small>HALF-ACRE TEA PAVILION · 能力样例</small>
+        </div>
+      </div>
+      <span class="badge">独立样例 · 不属本题四件套</span>
+    </header>
+
+    <section class="note" aria-label="样例说明">
+      <span class="eyebrow">A SEPARATE CAPABILITY SAMPLE</span>
+      <p>一座面向茶山的开放茶亭：一榀双坡屋面、一片月洞照壁、一池水镜、一方茶席。全部几何与材质由代码生成，无外部图片或模型。</p>
+    </section>
+
+    <div class="dock" role="group" aria-label="场景控制">
+      <label class="sun">
+        <span>日照</span>
+        <input id="sunSlider" type="range" min="7" max="18" step="0.1" value="10.5" aria-label="太阳时间" />
+        <output id="sunTime" for="sunSlider">10:30</output>
+      </label>
+      <button id="roofToggle" type="button" aria-pressed="true">隐藏屋顶</button>
+      <button id="resetView" type="button">复位视角</button>
+    </div>
+
+    <p class="hint">拖动旋转 · 滚轮缩放 · 单一场景，不设导览</p>
+
+    <div class="loading" id="loading">
+      <div>
+        <span class="loading-kicker">HALF-ACRE TEA PAVILION</span>
+        <h1>半亩茶亭</h1>
+        <p>正在搭建一榀屋面与一座月洞……</p>
+      </div>
+    </div>
+
+    <script type="module" src="./main.js"></script>
+  </body>
+</html>

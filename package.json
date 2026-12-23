@@ -12,6 +12,8 @@
     "test": "node --test tests/*.test.js",
     "test:e2e": "node scripts/e2e.mjs",
     "drawings": "node scripts/generate-drawings.mjs",
+    "sample:dev": "vite --config samples/tea-pavilion/vite.config.js",
+    "sample:test": "node samples/tea-pavilion/test.mjs",
     "check": "npm run test && npm run build && npm run test:e2e"
   },
   "dependencies": {
