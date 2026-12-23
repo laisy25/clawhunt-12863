@@ -1,0 +1,518 @@
+{
+  "runAt": "2026-12-23T18:27:06.032Z",
+  "environment": {
+    "node": "v24.14.0",
+    "platform": "win32",
+    "chrome": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+    "chromeVersion": "159.0.8154.113",
+    "build": "vite production build",
+    "baseUrl": "http://127.0.0.1:4317/"
+  },
+  "checks": [
+    {
+      "name": "生产构建返回 200",
+      "pass": true,
+      "detail": "status=200"
+    },
+    {
+      "name": "初始为自由漫游并位于南侧入口",
+      "pass": true,
+      "detail": "{\"x\":1,\"z\":20.6,\"yaw\":0,\"pitch\":0}"
+    },
+    {
+      "name": "初始日照为 10:30（7–18 可调中的默认值）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "默认不显示标注与剖切",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "加载遮罩已结束",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "8 个空间标注已定义（开启后挂载到 CSS2D 层）",
+      "pass": true,
+      "detail": "labels=8"
+    },
+    {
+      "name": "页面没有横向溢出（1440×900）",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "页面标题为溪山访客中心建筑漫游",
+      "pass": true,
+      "detail": "溪山访客中心 · 建筑漫游"
+    },
+    {
+      "name": "沿坡道/月拱门/入口可连续走到大厅北侧（y 0.9→2.52）",
+      "pass": true,
+      "detail": "walk=(1.00, -5.55), camY=2.52"
+    },
+    {
+      "name": "墙体碰撞有效（继续前进不再穿墙）",
+      "pass": true,
+      "detail": "-5.552 → -5.552"
+    },
+    {
+      "name": "重置恢复南侧起点、默认日照与全部开关",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "鼠标拖动可以改变漫游朝向",
+      "pass": true,
+      "detail": "yaw=-0.384"
+    },
+    {
+      "name": "总览模式启用并切到轴测机位",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "总览滚轮缩放改变相机距离",
+      "pass": true,
+      "detail": "28.71 → 20.05"
+    },
+    {
+      "name": "标注开关显示 8 个空间标注",
+      "pass": true,
+      "detail": "visible=8"
+    },
+    {
+      "name": "标注可再次关闭",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "剖切模式关闭墙体上部/屋面并显示切面盖板",
+      "pass": true,
+      "detail": "clipped=37"
+    },
+    {
+      "name": "剖切模式可恢复完整建筑",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "日照滑杆更新到 16:30",
+      "pass": true,
+      "detail": "16:30"
+    },
+    {
+      "name": "进入导览后自动播放并显示第一段字幕",
+      "pass": true,
+      "detail": "01 / 抵达"
+    },
+    {
+      "name": "导览在 0:45 位于第 5 段展厅",
+      "pass": true,
+      "detail": "05 / 主题展厅 | 0:45 / 1:30"
+    },
+    {
+      "name": "导览第 8 段为 1:30 前的航拍定格",
+      "pass": true,
+      "detail": "08 / 山谷剖面"
+    },
+    {
+      "name": "导览在 90 秒结束并停在末帧",
+      "pass": true,
+      "detail": "elapsed=90, play=重播"
+    },
+    {
+      "name": "末帧点击重播可重新开始",
+      "pass": true,
+      "detail": "elapsed=0.47"
+    },
+    {
+      "name": "6 个公共空间均可从南侧入口步行到达（0.12m 网格，0.26m 半径）",
+      "pass": true,
+      "detail": "reached=6/6, 133ms"
+    },
+    {
+      "name": "渲染预算：draw calls ≤ 260",
+      "pass": true,
+      "detail": "calls=151"
+    },
+    {
+      "name": "渲染预算：三角面 ≤ 160 000",
+      "pass": true,
+      "detail": "triangles=50438"
+    },
+    {
+      "name": "WebGL2 上下文与合并后的几何数量健康",
+      "pass": true,
+      "detail": "geometries=133, textures=20"
+    },
+    {
+      "name": "静态合并生效（合并了 700+ 个原网格）",
+      "pass": true,
+      "detail": "{\"mergedGroups\":39,\"mergedMeshes\":777,\"sourceMeshes\":794}"
+    },
+    {
+      "name": "页面未加载任何外部网络资源",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端无横向溢出",
+      "pass": true,
+      "detail": "390/390"
+    },
+    {
+      "name": "移动端显示四向触摸方向键",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端方向键与底部控制条不重叠",
+      "pass": true,
+      "detail": "738 ≤ 749"
+    },
+    {
+      "name": "移动端顶部模式与数据按钮在视口内",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "移动端总览使用竖屏远机位",
+      "pass": true,
+      "detail": "fov=60, cam=28.0,21.0,38.0"
+    },
+    {
+      "name": "移动端方向键可驱动行走",
+      "pass": true,
+      "detail": "20.60 → 18.54"
+    },
+    {
+      "name": "桌面端无未捕获页面异常",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "移动端无未捕获页面异常",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "控制台无 error 级日志",
+      "pass": true,
+      "detail": "[]"
+    }
+  ],
+  "metrics": {
+    "initial": {
+      "mode": "walk",
+      "hour": 10.5,
+      "labels": false,
+      "section": false,
+      "tourElapsed": 0,
+      "tourPlaying": false,
+      "tourShot": 0,
+      "fps": 219.2,
+      "walk": {
+        "x": 1,
+        "z": 20.6,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "camera": [
+        1,
+        1.62,
+        20.6
+      ],
+      "fov": 55
+    },
+    "afterWalk": {
+      "mode": "walk",
+      "hour": 10.5,
+      "labels": false,
+      "section": false,
+      "tourElapsed": 0,
+      "tourPlaying": false,
+      "tourShot": 0,
+      "fps": 106.6,
+      "walk": {
+        "x": 1,
+        "z": -5.55240000000002,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "camera": [
+        1,
+        2.52,
+        -5.552
+      ],
+      "fov": 55
+    },
+    "orbit": {
+      "mode": "orbit",
+      "hour": 10.5,
+      "labels": false,
+      "section": false,
+      "tourElapsed": 0,
+      "tourPlaying": false,
+      "tourShot": 0,
+      "fps": 62.9,
+      "walk": {
+        "x": 1,
+        "z": 20.6,
+        "yaw": 0,
+        "pitch": 0
+      },
+      "camera": [
+        16.5,
+        10.6,
+        22
+      ],
+      "fov": 49
+    },
+    "overview": {
+      "ready": true,
+      "fps": 50.6,
+      "calls": 151,
+      "triangles": 50438,
+      "geometries": 90,
+      "textures": 20,
+      "colliders": 105,
+      "glassPanes": 16,
+      "labels": 8,
+      "labelsVisible": false,
+      "capsVisible": false,
+      "clippedMaterials": 0,
+      "pointLights": 7,
+      "camera": [
+        16.5,
+        10.599999999999998,
+        22
+      ],
+      "cameraFov": 49,
+      "size": [
+        1440,
+        900
+      ],
+      "pixelRatio": 1,
+      "webgl": "webgl2",
+      "buildingMaterials": 37,
+      "merge": {
+        "mergedGroups": 39,
+        "mergedMeshes": 777,
+        "sourceMeshes": 794
+      }
+    },
+    "tour45": {
+      "state": {
+        "mode": "tour",
+        "hour": 10.5,
+        "labels": false,
+        "section": false,
+        "tourElapsed": 45,
+        "tourPlaying": false,
+        "tourShot": 4,
+        "fps": 60.7,
+        "walk": {
+          "x": 1,
+          "z": 20.6,
+          "yaw": 0,
+          "pitch": 0
+        },
+        "camera": [
+          -2.835,
+          2.4,
+          0.893
+        ],
+        "fov": 55
+      },
+      "title": "05 / 主题展厅",
+      "time": "0:45 / 1:30"
+    },
+    "reachability": {
+      "ok": true,
+      "step": 0.12,
+      "radius": 0.26,
+      "reached": 6,
+      "total": 6,
+      "targets": [
+        {
+          "id": "lobby",
+          "name": "接待厅",
+          "reachable": true
+        },
+        {
+          "id": "gallery",
+          "name": "主题展厅",
+          "reachable": true
+        },
+        {
+          "id": "tea",
+          "name": "茶室",
+          "reachable": true
+        },
+        {
+          "id": "workshop",
+          "name": "手作工坊",
+          "reachable": true
+        },
+        {
+          "id": "shop",
+          "name": "展售",
+          "reachable": true
+        },
+        {
+          "id": "wc",
+          "name": "无障碍卫生间",
+          "reachable": true
+        }
+      ],
+      "ms": 133
+    },
+    "render": {
+      "ready": true,
+      "fps": 61.5,
+      "calls": 151,
+      "triangles": 50438,
+      "geometries": 133,
+      "textures": 20,
+      "colliders": 105,
+      "glassPanes": 16,
+      "labels": 8,
+      "labelsVisible": false,
+      "capsVisible": false,
+      "clippedMaterials": 0,
+      "pointLights": 7,
+      "camera": [
+        16.5,
+        10.599999999999998,
+        22
+      ],
+      "cameraFov": 49,
+      "size": [
+        1440,
+        900
+      ],
+      "pixelRatio": 1,
+      "webgl": "webgl2",
+      "buildingMaterials": 37,
+      "merge": {
+        "mergedGroups": 39,
+        "mergedMeshes": 777,
+        "sourceMeshes": 794
+      }
+    },
+    "mobileLayout": {
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "touchPadDisplay": "grid",
+      "dock": {
+        "x": 12,
+        "y": 749,
+        "width": 366,
+        "height": 81,
+        "right": 378,
+        "bottom": 830
+      },
+      "touchPad": {
+        "x": 16,
+        "y": 644,
+        "width": 144,
+        "height": 94,
+        "right": 160,
+        "bottom": 738
+      },
+      "tabs": {
+        "x": 141.5,
+        "y": 14,
+        "width": 151.796875,
+        "height": 37,
+        "right": 293.296875,
+        "bottom": 51
+      },
+      "info": {
+        "x": 328.078125,
+        "y": 15.5,
+        "width": 45.921875,
+        "height": 34,
+        "right": 374,
+        "bottom": 49.5
+      },
+      "controls": [
+        {
+          "label": "前进",
+          "r": {
+            "x": 66,
+            "y": 644,
+            "width": 44,
+            "height": 44,
+            "top": 644,
+            "right": 110,
+            "bottom": 688,
+            "left": 66
+          }
+        },
+        {
+          "label": "左移",
+          "r": {
+            "x": 16,
+            "y": 694,
+            "width": 44,
+            "height": 44,
+            "top": 694,
+            "right": 60,
+            "bottom": 738,
+            "left": 16
+          }
+        },
+        {
+          "label": "后退",
+          "r": {
+            "x": 66,
+            "y": 694,
+            "width": 44,
+            "height": 44,
+            "top": 694,
+            "right": 110,
+            "bottom": 738,
+            "left": 66
+          }
+        },
+        {
+          "label": "右移",
+          "r": {
+            "x": 116,
+            "y": 694,
+            "width": 44,
+            "height": 44,
+            "top": 694,
+            "right": 160,
+            "bottom": 738,
+            "left": 116
+          }
+        }
+      ]
+    }
+  },
+  "artifacts": [
+    "docs/images/01-walk-arrival.png",
+    "docs/images/02-overview.png",
+    "docs/images/02b-overview-labels.png",
+    "docs/images/03-section.png",
+    "docs/images/04-tour-gallery.png",
+    "docs/images/05-mobile-walk.png",
+    "docs/images/05b-mobile-orbit.png"
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "externalRequests": [],
+  "passed": 39,
+  "failed": 0,
+  "total": 39,
+  "ok": true,
+  "finishedAt": "2026-12-23T18:28:16.816Z"
+}

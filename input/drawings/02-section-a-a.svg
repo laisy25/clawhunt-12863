@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1020" width="1600" height="1020">
+  <defs>
+    <pattern id="pEarth" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <rect width="12" height="12" fill="#b98a60"/>
+      <path d="M0 3h12M0 8h12M0 11h12" stroke="#8f6644" stroke-width="0.8" opacity="0.45"/>
+      <path d="M3 0v12M9 0v12" stroke="#d2ab80" stroke-width="0.7" opacity="0.35"/>
+    </pattern>
+    <pattern id="pRoof" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#3a4144"/>
+      <path d="M0 5h10" stroke="#687276" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <pattern id="pPlanter" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#dfe7d1"/>
+      <circle cx="2.5" cy="2.5" r="1" fill="#8b9c70" opacity="0.65"/>
+      <circle cx="7" cy="6.5" r="1.2" fill="#6f855d" opacity="0.55"/>
+      <path d="M1 7.5l2-2M5 3l2 2" stroke="#9aae7e" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <pattern id="pGravel" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#d7d0c1"/>
+      <circle cx="1.6" cy="1.8" r="0.7" fill="#a8a08f" opacity="0.65"/>
+      <circle cx="5" cy="4.6" r="0.8" fill="#b8b09e" opacity="0.65"/>
+      <circle cx="2.8" cy="6" r="0.5" fill="#8b8578" opacity="0.5"/>
+    </pattern>
+    <pattern id="pStone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d6d1c4"/>
+      <path d="M0 6h12M6 0v6M2 6v6M9 6v6" stroke="#a6a092" stroke-width="0.8" opacity="0.75"/>
+    </pattern>
+    <pattern id="pWater" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#c8dddf"/>
+      <path d="M0 4q3.5-3 7 0t7 0M0 10q3.5-3 7 0t7 0" fill="none" stroke="#7fa9ad" stroke-width="0.9" opacity="0.7"/>
+    </pattern>
+    <pattern id="pFoliage" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dce7d1"/>
+      <circle cx="3" cy="4" r="2" fill="#b6c8a3" opacity="0.7"/>
+      <circle cx="10" cy="9" r="2.8" fill="#c5d4b4" opacity="0.7"/>
+      <circle cx="7" cy="2" r="1.2" fill="#9bb188" opacity="0.5"/>
+    </pattern>
+    <pattern id="pSlatted" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#c9a67b"/>
+      <path d="M3 0v6" stroke="#8d6a46" stroke-width="1" opacity="0.6"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#a66d3b"/>
+    </marker>
+    <marker id="arrowInk" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#202820"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1020" fill="#fbfaf6"/>
+  <text x="110.00" y="50.00" fill="#202820" font-size="25" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="3">溪山访客中心 · A–A 剖面图</text>
+  <text x="112.00" y="72.00" fill="#747b70" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2">SECTION A–A — THROUGH COURTYARD, CAMPOR TREE &amp; WATER TABLE</text>
+  <text x="112.00" y="96.00" fill="#a66d3b" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">剖切位置见总平面 XSC-A-00；z = 2.9m，向北看</text>
+  <rect x="110.00" y="494.40" width="1334.00" height="55.20" rx="0" fill="#e8ebe1" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="110.00" y1="494.40" x2="1444.00" y2="494.40" stroke="#27312a" stroke-width="1.2" stroke-linecap="butt"  opacity="1"/>
+  <line x1="110.00" y1="495.40" x2="1444.00" y2="495.40" stroke="#d8ad7c" stroke-width="0.8" stroke-linecap="butt"  opacity="0.6"/>
+  <rect x="179.00" y="454.84" width="1196.00" height="1.84" rx="0" fill="#c9c4b7" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="271.00" y="454.84" width="1012.00" height="1.84" rx="0" fill="#cfcac0" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="262.72" y="292.00" width="16.56" height="161.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="678.10" y="292.00" width="13.80" height="161.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="954.10" y="292.00" width="13.80" height="161.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="1274.72" y="292.00" width="16.56" height="161.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <polygon points="243.4,303.04 478,209.2 478,217.02 243.4,310.86" fill="url(#pRoof)" stroke="#27312a" stroke-width="1"/>
+  <polygon points="712.6,303.04 478,209.2 478,217.02 712.6,310.86" fill="url(#pRoof)" stroke="#27312a" stroke-width="1"/>
+  <rect x="262.72" y="299.82" width="414.00" height="4.00" rx="0" fill="#cfa878" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <line x1="271.00" y1="302.58" x2="685.00" y2="302.58" stroke="#27312a" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <rect x="262.72" y="453.00" width="430.56" height="1.84" rx="0" fill="#f3e5cf" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <polygon points="933.4,303.04 1122,209.2 1122,217.02 933.4,310.86" fill="url(#pRoof)" stroke="#27312a" stroke-width="1"/>
+  <polygon points="1310.6000000000001,303.04 1122,209.2 1122,217.02 1310.6000000000001,310.86" fill="url(#pRoof)" stroke="#27312a" stroke-width="1"/>
+  <rect x="952.72" y="299.82" width="322.00" height="4.00" rx="0" fill="#cfa878" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <line x1="961.00" y1="302.58" x2="1283.00" y2="302.58" stroke="#27312a" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <rect x="952.72" y="453.00" width="338.56" height="1.84" rx="0" fill="#f3e5cf" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <rect x="691.90" y="435.98" width="69.00" height="17.02" rx="0" fill="url(#pEarth)" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="696.50" y="434.14" width="59.80" height="3.00" rx="0" fill="#7d7a6d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="715.36" y="190.80" width="22.08" height="243.80" rx="0" fill="#6b5140" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <circle cx="726.40" cy="211.50" r="92.00" fill="url(#pFoliage)" stroke="#7d9470" stroke-width="1"  opacity="0.9"/>
+  <circle cx="763.20" cy="239.10" r="59.80" fill="url(#pFoliage)" stroke="#7d9470" stroke-width="0.8"  opacity="0.85"/>
+  <rect x="718.12" y="342.60" width="16.56" height="89.70" rx="0" fill="#6b5140" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="721.80" y="137.90" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">保留古樟（示意）</text>
+  <rect x="892.00" y="448.40" width="3.00" height="4.60" rx="0" fill="#9d9a8d" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="896.60" y="448.40" width="36.80" height="2.30" rx="0" fill="url(#pWater)" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="933.40" y="448.40" width="4.60" height="4.60" rx="0" fill="#9d9a8d" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="915.00" y="423.10" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">水镜</text>
+  <rect x="179.00" y="429.08" width="39.10" height="25.76" rx="0" fill="url(#pPlanter)" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <rect x="1335.90" y="429.08" width="39.10" height="25.76" rx="0" fill="url(#pPlanter)" stroke="#27312a" stroke-width="0.8"  opacity="1"/>
+  <text x="422.80" y="295.68" fill="#747b70" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">茶室</text>
+  <text x="422.80" y="471.40" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">木地板</text>
+  <text x="1122.00" y="295.68" fill="#747b70" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">展售</text>
+  <text x="1122.00" y="471.40" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">木地板</text>
+  <text x="823.00" y="418.50" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">庭院 +0.900</text>
+  <path d="M211.19999999999996 453 L202.19999999999996 446 L220.19999999999996 446 Z" fill="#202820"/>
+  <text x="225.20" y="451.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">+0.900 室内</text>
+  <path d="M211.19999999999996 292 L202.19999999999996 285 L220.19999999999996 285 Z" fill="#202820"/>
+  <text x="225.20" y="290.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">+4.400 檐口</text>
+  <path d="M211.19999999999996 209.2 L202.19999999999996 202.2 L220.19999999999996 202.2 Z" fill="#202820"/>
+  <text x="225.20" y="207.20" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">+6.200 屋脊</text>
+  <path d="M1191 494.40000000000003 L1182 487.40000000000003 L1200 487.40000000000003 Z" fill="#202820"/>
+  <text x="1205.00" y="492.40" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">±0.000 室外</text>
+  <path d="M611.4000000000001 301.20000000000005 L602.4000000000001 294.20000000000005 L620.4000000000001 294.20000000000005 Z" fill="#202820"/>
+  <text x="625.40" y="299.20" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">+4.200 吊顶</text>
+  <line x1="1411.80" y1="453.00" x2="1411.80" y2="209.20" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1406.80" y1="453.00" x2="1416.80" y2="453.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1406.80" y1="292.00" x2="1416.80" y2="292.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1406.80" y1="209.20" x2="1416.80" y2="209.20" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1384.20" y1="453.00" x2="1411.80" y2="453.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1384.20" y1="292.00" x2="1411.80" y2="292.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1384.20" y1="209.20" x2="1411.80" y2="209.20" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <text x="1419.80" y="372.50" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" transform="rotate(-90 1419.80 372.50)">3 500</text>
+  <text x="1419.80" y="250.60" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" transform="rotate(-90 1419.80 250.60)">1 800</text>
+  <line x1="271.00" y1="468.84" x2="271.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="685.00" y1="468.84" x2="685.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="271.00" y1="780.00" x2="685.00" y2="780.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="271.00" y1="776.00" x2="271.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="685.00" y1="776.00" x2="685.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="478.00" y="773.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">9 000</text>
+  <line x1="685.00" y1="468.84" x2="685.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="961.00" y1="468.84" x2="961.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="685.00" y1="780.00" x2="961.00" y2="780.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="685.00" y1="776.00" x2="685.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="961.00" y1="776.00" x2="961.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="823.00" y="773.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">6 000</text>
+  <line x1="961.00" y1="468.84" x2="961.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1283.00" y1="468.84" x2="1283.00" y2="780.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="961.00" y1="780.00" x2="1283.00" y2="780.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="961.00" y1="776.00" x2="961.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1283.00" y1="776.00" x2="1283.00" y2="784.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="1122.00" y="773.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">7 000</text>
+  <line x1="271.00" y1="804.00" x2="1283.00" y2="804.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="271.00" y1="800.00" x2="271.00" y2="808.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1283.00" y1="800.00" x2="1283.00" y2="808.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="777.00" y="822.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">22 000</text>
+  <text x="1190.00" y="112.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="2">图例</text><text x="1190.00" y="127.00" fill="#747b70" font-size="8" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2">LEGEND</text>
+  <rect x="1190.00" y="144.00" width="20.00" height="12.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="154.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">剖切墙体</text>
+  <rect x="1190.00" y="167.00" width="20.00" height="12.00" rx="0" fill="url(#pRoof)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="177.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">钛锌屋面</text>
+  <rect x="1190.00" y="190.00" width="20.00" height="12.00" rx="0" fill="#cfa878" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="200.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">木吊顶</text>
+  <rect x="1190.00" y="213.00" width="20.00" height="12.00" rx="0" fill="url(#pEarth)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="223.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">夯土 / 花池</text>
+  <rect x="1190.00" y="236.00" width="20.00" height="12.00" rx="0" fill="#7d7a6d" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="246.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">种植土</text>
+  <rect x="1190.00" y="259.00" width="20.00" height="12.00" rx="0" fill="#9d9a8d" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="269.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">青石</text>
+  <rect x="1190.00" y="282.00" width="20.00" height="12.00" rx="0" fill="url(#pWater)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="292.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">水镜</text>
+  <rect x="1190.00" y="305.00" width="20.00" height="12.00" rx="0" fill="url(#pFoliage)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1218.00" y="315.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">古樟（示意）</text>
+  <text x="1190.00" y="560.00" fill="#202820" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1.5">构造说明</text>
+  <text x="1190.00" y="584.00" fill="#747b70" font-size="8.7" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">1. 两翼檐口 +4.400，屋脊 +6.200，室内吊顶 +4.200。</text>
+  <text x="1190.00" y="602.00" fill="#747b70" font-size="8.7" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">2. 屋面为深灰钛锌板双坡，出檐 0.6m；南端山墙为抹灰面。</text>
+  <text x="1190.00" y="620.00" fill="#747b70" font-size="8.7" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">3. 庭院与室内同标高 +0.900；月拱门、坡道与庭院无台阶。</text>
+  <text x="1190.00" y="638.00" fill="#747b70" font-size="8.7" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">4. 古樟树池 1.5×1.5m，树池兼作坐凳；水镜 1.0×2.0m。</text>
+  <text x="1190.00" y="656.00" fill="#747b70" font-size="8.7" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">5. 树冠为示意，参考实现以程序化低模表达；不纳入结构计算。</text>
+  <text x="1190.00" y="728.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.5">比例尺 SCALE</text><rect x="1190.00" y="738.00" width="46.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1236.00" y="738.00" width="46.00" height="5.00" rx="0" fill="#fbfaf6" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1282.00" y="738.00" width="46.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1328.00" y="738.00" width="46.00" height="5.00" rx="0" fill="#fbfaf6" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1374.00" y="738.00" width="23.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><text x="1190.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">0</text><text x="1236.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">1</text><text x="1282.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">2</text><text x="1328.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">3</text><text x="1374.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">4</text><text x="1397.00" y="757.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">m</text>
+  <text x="1190.00" y="770.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">A–A 剖面 · 向北看 · 原创设计题面素材</text>
+  <g id="title-block">
+    <rect x="90" y="830" width="1420" height="150" fill="#fbfaf6" stroke="#27312a" stroke-width="1.4"/>
+    <line x1="90" y1="890" x2="1510" y2="890" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="570" y1="830" x2="570" y2="980" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="1330" y1="830" x2="1330" y2="980" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="1180" y1="890" x2="1330" y2="890" stroke="#27312a" stroke-width="0.8"/>
+    <text x="120" y="865" font-family='"Songti SC","SimSun",serif' font-size="30" fill="#202820" letter-spacing="6">A–A 剖面图</text>
+    <text x="122" y="908" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="2.3">SECTION A–A</text>
+    <text x="122" y="944" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">原创设计题面素材 · 2026.06 · 单位：米</text>
+    <text x="122" y="965" font-family='"Microsoft YaHei",sans-serif' font-size="10" fill="#747b70" opacity="0.85">本图不用于施工；空间尺寸、标高与洞口以配套数据表和参考实现核验为准。</text>
+    <text x="600" y="867" font-family='"Microsoft YaHei",sans-serif' font-size="16" fill="#202820">A–A 剖面图</text>
+    <text x="600" y="898" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="1.8">SECTION A–A</text>
+    <text x="600" y="934" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">比例 1:50 · A3 横向打印适配</text>
+    <text x="600" y="957" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">图号 XSC-A-03</text>
+    <text x="1355" y="867" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="1.6">SHEET</text>
+    <text x="1355" y="900" font-family='"Segoe UI",sans-serif' font-size="26" fill="#202820">XSC-A-03</text>
+    <text x="1355" y="936" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">授权：CC BY 4.0</text>
+    <text x="1355" y="958" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">参考代码：MIT</text>
+  </g>
+</svg>

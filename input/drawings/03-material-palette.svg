@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 920" width="1400" height="920">
+  <defs>
+    <pattern id="pEarth" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#b98a60"/>
+      <path d="M0 3h12M0 8h12M0 11h12" stroke="#8f6644" stroke-width="0.8" opacity="0.45"/>
+    </pattern>
+    <pattern id="pRoof" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#3a4144"/>
+      <path d="M0 5h10" stroke="#687276" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <pattern id="pStone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d6d1c4"/>
+      <path d="M0 6h12M6 0v6M2 6v6M9 6v6" stroke="#a6a092" stroke-width="0.8" opacity="0.75"/>
+    </pattern>
+    <pattern id="pFoliage" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dce7d1"/>
+      <circle cx="3" cy="4" r="2" fill="#b6c8a3" opacity="0.7"/>
+      <circle cx="10" cy="9" r="2.8" fill="#c5d4b4" opacity="0.7"/>
+    </pattern>
+    <pattern id="pWater" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#c8dddf"/>
+      <path d="M0 4q3.5-3 7 0t7 0M0 10q3.5-3 7 0t7 0" fill="none" stroke="#7fa9ad" stroke-width="0.9" opacity="0.7"/>
+    </pattern>
+  </defs>
+  <rect width="1400" height="920" fill="#fbfaf6"/>
+  <text x="90.00" y="60.00" fill="#202820" font-size="27" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="3">溪山访客中心 · 材料与色彩导则</text>
+  <text x="92.00" y="84.00" fill="#747b70" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2.2">MATERIAL &amp; COLOUR PALETTE — DESIGN INPUT</text>
+  <text x="92.00" y="112.00" fill="#747b70" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">所有材料以程序化方式表达；下表给出设计意图与色彩倾向，不要求逐像素复刻。</text>
+  <rect x="90.00" y="150.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="106.00" y="166.00" width="262.00" height="86.00" rx="2" fill="url(#pEarth)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="106.00" y="274.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">夯土</text>
+  <text x="158.00" y="274.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">RAMMED EARTH</text>
+  <text x="106.00" y="294.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#b98a60</text>
+  <text x="106.00" y="316.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">入口照壁、树池与花池；水平夯层清晰</text>
+  <text x="106.00" y="332.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">，颜色从暖赭到浅土。</text>
+  <rect x="408.00" y="150.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="424.00" y="166.00" width="262.00" height="86.00" rx="2" fill="#e2d8c5" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="424.00" y="274.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">石灰抹灰</text>
+  <text x="502.00" y="274.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">LIME PLASTER</text>
+  <text x="424.00" y="294.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#e2d8c5</text>
+  <text x="424.00" y="316.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">外墙与室内墙面；暖白、哑光，允许轻</text>
+  <text x="424.00" y="332.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">微色差与雨痕。</text>
+  <rect x="726.00" y="150.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="742.00" y="166.00" width="262.00" height="86.00" rx="2" fill="url(#pRoof)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="742.00" y="274.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">深灰钛锌板</text>
+  <text x="833.00" y="274.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">ZINC</text>
+  <text x="742.00" y="294.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#3a4144</text>
+  <text x="742.00" y="316.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">双坡屋面与北侧种植屋面收边；立边咬</text>
+  <text x="742.00" y="332.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">合，低反射。</text>
+  <rect x="1044.00" y="150.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="1060.00" y="166.00" width="262.00" height="86.00" rx="2" fill="#b07d49" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1060.00" y="274.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">白橡木</text>
+  <text x="1125.00" y="274.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">OAK</text>
+  <text x="1060.00" y="294.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#b07d49</text>
+  <text x="1060.00" y="316.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">檐底、吊顶、门窗框与固定家具；木纹</text>
+  <text x="1060.00" y="332.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">方向一致、不油亮。</text>
+  <rect x="90.00" y="384.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="106.00" y="400.00" width="262.00" height="86.00" rx="2" fill="url(#pStone)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="106.00" y="508.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">本地青石</text>
+  <text x="184.00" y="508.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">STONE</text>
+  <text x="106.00" y="528.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#96948a</text>
+  <text x="106.00" y="550.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">台地、庭院铺地与水池压顶；大块、错</text>
+  <text x="106.00" y="566.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">缝、哑光。</text>
+  <rect x="408.00" y="384.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="424.00" y="400.00" width="262.00" height="86.00" rx="2" fill="#698d99" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="424.00" y="508.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">透明 / 磨砂玻璃</text>
+  <text x="567.00" y="508.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">GLASS</text>
+  <text x="424.00" y="528.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#698d99</text>
+  <text x="424.00" y="550.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">外窗、入口固定扇与门；透明为主，卫</text>
+  <text x="424.00" y="566.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">生间高窗磨砂。</text>
+  <rect x="726.00" y="384.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="742.00" y="400.00" width="262.00" height="86.00" rx="2" fill="url(#pFoliage)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="742.00" y="508.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">植被</text>
+  <text x="794.00" y="508.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">PLANTING</text>
+  <text x="742.00" y="528.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#7f9367</text>
+  <text x="742.00" y="550.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">古樟、场地乔木、观赏草与低矮灌木；</text>
+  <text x="742.00" y="566.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">季相以常绿为主。</text>
+  <rect x="1044.00" y="384.00" width="294.00" height="210.00" rx="3" fill="#f7f4ec" stroke="#27312a" stroke-width="0.9"  opacity="1"/>
+  <rect x="1060.00" y="400.00" width="262.00" height="86.00" rx="2" fill="url(#pWater)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1060.00" y="508.00" fill="#202820" font-size="17" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1">水</text>
+  <text x="1099.00" y="508.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.4">WATER</text>
+  <text x="1060.00" y="528.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1">#3b6a68</text>
+  <text x="1060.00" y="550.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">庭院水镜；浅色水面、细波纹，可反射</text>
+  <text x="1060.00" y="566.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">天光与檐口。</text>
+  <rect x="90.00" y="700.00" width="1220.00" height="1.00" rx="0" fill="#27312a" stroke="none" stroke-width="1"  opacity="0.45"/>
+  <text x="90.00" y="736.00" fill="#202820" font-size="14" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="2">表达要求</text>
+  <text x="90.00" y="766.00" fill="#747b70" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">光影：默认 10:30 的南向日光，长阴影、冷暖对比清晰；室内用暖色点光补足，不出现纯黑死角。</text>
+  <text x="90.00" y="790.00" fill="#747b70" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">比例：低模允许，但门高 / 墙高 / 屋顶坡度 / 洞口宽度要能读出建筑尺度；家具服务于空间，不喧宾夺主。</text>
+  <text x="90.00" y="814.00" fill="#747b70" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">克制：同一画面主色不超过三种；木、土、石、金属、玻璃各自有清楚的触感，避免整屏高饱和橙色。</text>
+  <text x="90.00" y="838.00" fill="#747b70" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">来源：全部几何、贴图与文字由本题原创生成，不加载外部模型 / 图片 / 字体；可安全用于 AI 训练与评测。</text>
+  <text x="90.00" y="878.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">素材授权：CC BY 4.0（文本、图纸、材质板）；参考实现代码：MIT；允许改写与 AI 训练 / 评测。</text>
+  <text x="1230.00" y="878.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="end" opacity="1" letter-spacing="1.5">PALETTE / 2026.06</text>
+</svg>

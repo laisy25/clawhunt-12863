@@ -1,0 +1,359 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1180" width="1600" height="1180">
+  <defs>
+    <pattern id="pEarth" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(0)">
+      <rect width="12" height="12" fill="#b98a60"/>
+      <path d="M0 3h12M0 8h12M0 11h12" stroke="#8f6644" stroke-width="0.8" opacity="0.45"/>
+      <path d="M3 0v12M9 0v12" stroke="#d2ab80" stroke-width="0.7" opacity="0.35"/>
+    </pattern>
+    <pattern id="pRoof" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#3a4144"/>
+      <path d="M0 5h10" stroke="#687276" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <pattern id="pPlanter" width="9" height="9" patternUnits="userSpaceOnUse">
+      <rect width="9" height="9" fill="#dfe7d1"/>
+      <circle cx="2.5" cy="2.5" r="1" fill="#8b9c70" opacity="0.65"/>
+      <circle cx="7" cy="6.5" r="1.2" fill="#6f855d" opacity="0.55"/>
+      <path d="M1 7.5l2-2M5 3l2 2" stroke="#9aae7e" stroke-width="0.8" opacity="0.55"/>
+    </pattern>
+    <pattern id="pGravel" width="7" height="7" patternUnits="userSpaceOnUse">
+      <rect width="7" height="7" fill="#d7d0c1"/>
+      <circle cx="1.6" cy="1.8" r="0.7" fill="#a8a08f" opacity="0.65"/>
+      <circle cx="5" cy="4.6" r="0.8" fill="#b8b09e" opacity="0.65"/>
+      <circle cx="2.8" cy="6" r="0.5" fill="#8b8578" opacity="0.5"/>
+    </pattern>
+    <pattern id="pStone" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#d6d1c4"/>
+      <path d="M0 6h12M6 0v6M2 6v6M9 6v6" stroke="#a6a092" stroke-width="0.8" opacity="0.75"/>
+    </pattern>
+    <pattern id="pWater" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#c8dddf"/>
+      <path d="M0 4q3.5-3 7 0t7 0M0 10q3.5-3 7 0t7 0" fill="none" stroke="#7fa9ad" stroke-width="0.9" opacity="0.7"/>
+    </pattern>
+    <pattern id="pFoliage" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#dce7d1"/>
+      <circle cx="3" cy="4" r="2" fill="#b6c8a3" opacity="0.7"/>
+      <circle cx="10" cy="9" r="2.8" fill="#c5d4b4" opacity="0.7"/>
+      <circle cx="7" cy="2" r="1.2" fill="#9bb188" opacity="0.5"/>
+    </pattern>
+    <pattern id="pSlatted" width="6" height="6" patternUnits="userSpaceOnUse">
+      <rect width="6" height="6" fill="#c9a67b"/>
+      <path d="M3 0v6" stroke="#8d6a46" stroke-width="1" opacity="0.6"/>
+    </pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#a66d3b"/>
+    </marker>
+    <marker id="arrowInk" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+      <path d="M0 0L8 4L0 8Z" fill="#202820"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="1180" fill="#fbfaf6"/>
+  <text x="100.00" y="52.00" fill="#202820" font-size="25" font-family='"Songti SC","Noto Serif SC","SimSun",serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="3">溪山访客中心 · 首层平面图</text>
+  <text x="102.00" y="74.00" fill="#747b70" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2.2">XISHAN VALLEY VISITOR CENTRE — GROUND FLOOR PLAN</text>
+  <text x="102.00" y="100.00" fill="#a66d3b" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2">方案设计输入 / DESIGN INPUT</text>
+  <rect x="144.00" y="148.00" width="1144.00" height="704.00" rx="0" fill="#e9e7e0" stroke="#27312a" stroke-width="1.2"  opacity="1"/>
+  <rect x="144.00" y="148.00" width="1144.00" height="37.40" rx="0" fill="url(#pPlanter)" stroke="#6f7b62" stroke-width="0.9"  opacity="1"/>
+  <rect x="144.00" y="185.40" width="37.40" height="629.20" rx="0" fill="url(#pPlanter)" stroke="#6f7b62" stroke-width="0.9"  opacity="1"/>
+  <rect x="1250.60" y="185.40" width="37.40" height="629.20" rx="0" fill="url(#pPlanter)" stroke="#6f7b62" stroke-width="0.9"  opacity="1"/>
+  <rect x="144.00" y="814.60" width="550.00" height="37.40" rx="0" fill="url(#pPlanter)" stroke="#6f7b62" stroke-width="0.9"  opacity="1"/>
+  <rect x="826.00" y="814.60" width="462.00" height="37.40" rx="0" fill="url(#pPlanter)" stroke="#6f7b62" stroke-width="0.9"  opacity="1"/>
+  <rect x="694.00" y="852.00" width="132.00" height="88.00" rx="0" fill="url(#pStone)" stroke="#27312a" stroke-width="1"  opacity="1"/>
+  <rect x="694.00" y="852.00" width="132.00" height="88.00" rx="0" fill="url(#pStone)" stroke="#27312a" stroke-width="1"  opacity="1"/>
+  <line x1="760.00" y1="926.80" x2="760.00" y2="867.40" stroke="#a66d3b" stroke-width="1.6" stroke-linecap="butt" stroke-dasharray="5 5" opacity="1"/>
+  <text x="766.60" y="902.60" fill="#a66d3b" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1">↑ 无障碍坡道 1:12 · 净宽 2.4m</text>
+  <text x="766.60" y="920.20" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">至南侧场地 ±0.000</text>
+  <rect x="628.00" y="456.00" width="264.00" height="308.00" rx="0" fill="url(#pStone)" stroke="#8d897e" stroke-width="0.8"  opacity="1"/>
+  <rect x="628.00" y="236.00" width="264.00" height="220.00" rx="0" fill="#f4f0e6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="456.00" width="396.00" height="132.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="588.00" width="396.00" height="176.00" rx="0" fill="#f6ecdc" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="456.00" width="308.00" height="132.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="588.00" width="308.00" height="176.00" rx="0" fill="#f6ecdc" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="236.00" width="220.00" height="220.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="452.00" y="236.00" width="176.00" height="110.00" rx="0" fill="#eaf1ef" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="452.00" y="346.00" width="176.00" height="110.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="236.00" width="154.00" height="220.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="1046.00" y="236.00" width="154.00" height="220.00" rx="0" fill="#efede6" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="716.00" y="456.00" width="88.00" height="308.00" rx="0" fill="#e3d7c4" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="628.00" y="515.40" width="88.00" height="44.00" rx="0" fill="#e3d7c4" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="628.00" y="667.20" width="88.00" height="44.00" rx="0" fill="#e3d7c4" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="804.00" y="502.20" width="88.00" height="44.00" rx="0" fill="#e3d7c4" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="804.00" y="700.20" width="88.00" height="44.00" rx="0" fill="#e3d7c4" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="826.00" y="579.20" width="44.00" height="88.00" rx="0" fill="url(#pWater)" stroke="#66878a" stroke-width="1"  opacity="1"/>
+  <rect x="830.40" y="583.60" width="35.20" height="79.20" rx="0" fill="url(#pWater)" stroke="#698d99" stroke-width="0.7"  opacity="1"/>
+  <rect x="634.60" y="594.60" width="66.00" height="66.00" rx="0" fill="#ead8bd" stroke="#a66d3b" stroke-width="1.2"  opacity="1"/>
+  <rect x="645.16" y="605.16" width="44.88" height="44.88" rx="0" fill="url(#pFoliage)" stroke="none" stroke-width="1"  opacity="1"/>
+  <circle cx="667.60" cy="627.60" r="107.80" fill="none" stroke="#7d9470" stroke-width="1.1" stroke-dasharray="5 4" opacity="1"/>
+  <circle cx="667.60" cy="627.60" r="7.92" fill="#6a5440" stroke="#202820" stroke-width="0.7"  opacity="1"/>
+  <rect x="232.00" y="228.08" width="968.00" height="15.84" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="756.08" width="396.00" height="15.84" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="756.08" width="308.00" height="15.84" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="224.08" y="236.00" width="15.84" height="528.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="1192.08" y="236.00" width="15.84" height="528.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="621.40" y="456.00" width="13.20" height="308.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="885.40" y="456.00" width="13.20" height="308.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="628.00" y="449.40" width="264.00" height="13.20" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="450.72" width="396.00" height="10.56" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="450.72" width="308.00" height="10.56" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="622.72" y="236.00" width="10.56" height="220.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="446.72" y="236.00" width="10.56" height="220.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="452.00" y="340.72" width="176.00" height="10.56" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="886.72" y="236.00" width="10.56" height="220.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="1040.72" y="236.00" width="10.56" height="220.00" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="232.00" y="582.72" width="396.00" height="10.56" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="892.00" y="582.72" width="308.00" height="10.56" rx="0" fill="#2b352d" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="267.20" y="228.08" width="105.60" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="267.20" y1="228.08" x2="267.20" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="372.80" y1="228.08" x2="372.80" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="269.40" y1="236.00" x2="370.60" y2="236.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="269.40" y1="233.15" x2="370.60" y2="233.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="269.40" y1="238.85" x2="370.60" y2="238.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="487.20" y="228.08" width="44.00" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="487.20" y1="228.08" x2="487.20" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="531.20" y1="228.08" x2="531.20" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="489.40" y1="236.00" x2="529.00" y2="236.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="489.40" y1="233.15" x2="529.00" y2="233.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="489.40" y1="238.85" x2="529.00" y2="238.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="676.40" y="228.08" width="167.20" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="676.40" y1="228.08" x2="676.40" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="843.60" y1="228.08" x2="843.60" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="678.60" y1="236.00" x2="841.40" y2="236.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="678.60" y1="233.15" x2="841.40" y2="233.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="678.60" y1="238.85" x2="841.40" y2="238.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="944.80" y="228.08" width="61.60" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="944.80" y1="228.08" x2="944.80" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1006.40" y1="228.08" x2="1006.40" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="947.00" y1="236.00" x2="1004.20" y2="236.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="947.00" y1="233.15" x2="1004.20" y2="233.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="947.00" y1="238.85" x2="1004.20" y2="238.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="1068.00" y="228.08" width="96.80" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="1068.00" y1="228.08" x2="1068.00" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1164.80" y1="228.08" x2="1164.80" y2="243.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1070.20" y1="236.00" x2="1162.60" y2="236.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1070.20" y1="233.15" x2="1162.60" y2="233.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1070.20" y1="238.85" x2="1162.60" y2="238.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="249.60" y="756.08" width="105.60" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="249.60" y1="756.08" x2="249.60" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="355.20" y1="756.08" x2="355.20" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="251.80" y1="764.00" x2="353.00" y2="764.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="251.80" y1="761.15" x2="353.00" y2="761.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="251.80" y1="766.85" x2="353.00" y2="766.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="399.20" y="756.08" width="52.80" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="399.20" y1="756.08" x2="399.20" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="452.00" y1="756.08" x2="452.00" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="400.08" y1="759.56" x2="451.12" y2="759.56" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="971.20" y="756.08" width="149.60" height="15.84" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="971.20" y1="756.08" x2="971.20" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1120.80" y1="756.08" x2="1120.80" y2="771.92" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="973.40" y1="764.00" x2="1118.60" y2="764.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="973.40" y1="761.15" x2="1118.60" y2="761.15" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="973.40" y1="766.85" x2="1118.60" y2="766.85" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="224.08" y="271.20" width="15.84" height="70.40" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="224.08" y1="271.20" x2="239.92" y2="271.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="224.08" y1="341.60" x2="239.92" y2="341.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="273.40" x2="232.00" y2="339.40" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="229.15" y1="273.40" x2="229.15" y2="339.40" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="234.85" y1="273.40" x2="234.85" y2="339.40" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="224.08" y="473.60" width="15.84" height="96.80" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="224.08" y1="473.60" x2="239.92" y2="473.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="224.08" y1="570.40" x2="239.92" y2="570.40" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="475.80" x2="232.00" y2="568.20" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="229.15" y1="475.80" x2="229.15" y2="568.20" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="234.85" y1="475.80" x2="234.85" y2="568.20" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="224.08" y="623.20" width="15.84" height="114.40" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="224.08" y1="623.20" x2="239.92" y2="623.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="224.08" y1="737.60" x2="239.92" y2="737.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="625.40" x2="232.00" y2="735.40" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="229.15" y1="625.40" x2="229.15" y2="735.40" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="234.85" y1="625.40" x2="234.85" y2="735.40" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="1192.08" y="271.20" width="15.84" height="61.60" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="1192.08" y1="271.20" x2="1207.92" y2="271.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1192.08" y1="332.80" x2="1207.92" y2="332.80" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="273.40" x2="1200.00" y2="330.60" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1197.15" y1="273.40" x2="1197.15" y2="330.60" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1202.85" y1="273.40" x2="1202.85" y2="330.60" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="1192.08" y="469.20" width="15.84" height="96.80" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="1192.08" y1="469.20" x2="1207.92" y2="469.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1192.08" y1="566.00" x2="1207.92" y2="566.00" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="471.40" x2="1200.00" y2="563.80" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1197.15" y1="471.40" x2="1197.15" y2="563.80" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1202.85" y1="471.40" x2="1202.85" y2="563.80" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="1192.08" y="618.80" width="15.84" height="114.40" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="1192.08" y1="618.80" x2="1207.92" y2="618.80" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1192.08" y1="733.20" x2="1207.92" y2="733.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="621.00" x2="1200.00" y2="731.00" stroke="#698d99" stroke-width="1.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1197.15" y1="621.00" x2="1197.15" y2="731.00" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1202.85" y1="621.00" x2="1202.85" y2="731.00" stroke="#698d99" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="621.40" y="517.60" width="13.20" height="66.00" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="621.40" y1="517.60" x2="634.60" y2="517.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="621.40" y1="583.60" x2="634.60" y2="583.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="624.30" y1="518.48" x2="624.30" y2="582.72" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="621.40" y="649.60" width="13.20" height="70.40" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="621.40" y1="649.60" x2="634.60" y2="649.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="621.40" y1="720.00" x2="634.60" y2="720.00" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="624.30" y1="650.48" x2="624.30" y2="719.12" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="885.40" y="500.00" width="13.20" height="61.60" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="885.40" y1="500.00" x2="898.60" y2="500.00" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="885.40" y1="561.60" x2="898.60" y2="561.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="888.30" y1="500.88" x2="888.30" y2="560.72" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="885.40" y="680.40" width="13.20" height="70.40" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="885.40" y1="680.40" x2="898.60" y2="680.40" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="885.40" y1="750.80" x2="898.60" y2="750.80" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="888.30" y1="681.28" x2="888.30" y2="749.92" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="654.40" y="449.40" width="211.20" height="13.20" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="654.40" y1="449.40" x2="654.40" y2="462.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="865.60" y1="449.40" x2="865.60" y2="462.60" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="655.72" y1="456.00" x2="707.20" y2="456.00" stroke="#698d99" stroke-width="1.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="814.12" y1="456.00" x2="865.60" y2="456.00" stroke="#698d99" stroke-width="1.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="654.40" y1="451.51" x2="654.40" y2="460.49" stroke="#202820" stroke-width="1.2" stroke-linecap="butt"  opacity="1"/>
+  <line x1="707.20" y1="451.51" x2="707.20" y2="460.49" stroke="#202820" stroke-width="1.2" stroke-linecap="butt"  opacity="1"/>
+  <line x1="812.80" y1="451.51" x2="812.80" y2="460.49" stroke="#202820" stroke-width="1.2" stroke-linecap="butt"  opacity="1"/>
+  <line x1="865.60" y1="451.51" x2="865.60" y2="460.49" stroke="#202820" stroke-width="1.2" stroke-linecap="butt"  opacity="1"/>
+  <line x1="707.20" y1="451.51" x2="812.80" y2="451.51" stroke="#202820" stroke-width="0.7" stroke-linecap="butt" stroke-dasharray="3 3" opacity="1"/>
+  <rect x="326.16" y="452.62" width="40.48" height="6.76" rx="0" fill="#d8b487" stroke="#202820" stroke-width="0.8"  opacity="1"/>
+  <circle cx="361.36" cy="456.00" r="1.40" fill="#202820" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="524.16" y="452.62" width="40.48" height="6.76" rx="0" fill="#d8b487" stroke="#202820" stroke-width="0.8"  opacity="1"/>
+  <circle cx="559.36" cy="456.00" r="1.40" fill="#202820" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="946.56" y="452.62" width="40.48" height="6.76" rx="0" fill="#d8b487" stroke="#202820" stroke-width="0.8"  opacity="1"/>
+  <circle cx="981.76" cy="456.00" r="1.40" fill="#202820" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="1104.96" y="452.62" width="40.48" height="6.76" rx="0" fill="#d8b487" stroke="#202820" stroke-width="0.8"  opacity="1"/>
+  <circle cx="1140.16" cy="456.00" r="1.40" fill="#202820" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="622.72" y="271.20" width="10.56" height="44.00" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="622.72" y1="271.20" x2="633.28" y2="271.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="622.72" y1="315.20" x2="633.28" y2="315.20" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="625.04" y1="272.08" x2="625.04" y2="314.32" stroke="#a66d3b" stroke-width="0.9" stroke-linecap="butt" stroke-dasharray="2 3" opacity="1"/>
+  <rect x="624.62" y="396.16" width="6.76" height="40.48" rx="0" fill="#d8b487" stroke="#202820" stroke-width="0.8"  opacity="1"/>
+  <circle cx="628.00" cy="431.36" r="1.40" fill="#202820" stroke="none" stroke-width="1"  opacity="1"/>
+  <rect x="408.00" y="582.72" width="158.40" height="10.56" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="408.00" y1="582.72" x2="408.00" y2="593.28" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="566.40" y1="582.72" x2="566.40" y2="593.28" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="931.60" y="582.72" width="184.80" height="10.56" rx="0" fill="#faf9f5" stroke="none" stroke-width="1"  opacity="1"/>
+  <line x1="931.60" y1="582.72" x2="931.60" y2="593.28" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1116.40" y1="582.72" x2="1116.40" y2="593.28" stroke="#747b70" stroke-width="0.7" stroke-linecap="butt"  opacity="1"/>
+  <rect x="625.80" y="516.60" width="4.40" height="68.00" rx="0" fill="none" stroke="#b07d49" stroke-width="1.2"  opacity="0.8"/>
+  <rect x="625.80" y="648.60" width="4.40" height="72.40" rx="0" fill="none" stroke="#b07d49" stroke-width="1.2"  opacity="0.8"/>
+  <rect x="889.80" y="499.00" width="4.40" height="63.60" rx="0" fill="none" stroke="#b07d49" stroke-width="1.2"  opacity="0.8"/>
+  <rect x="889.80" y="679.40" width="4.40" height="72.40" rx="0" fill="none" stroke="#b07d49" stroke-width="1.2"  opacity="0.8"/>
+  <text x="760.00" y="341.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">接待厅</text>
+  <text x="760.00" y="359.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">30 m²</text>
+  <text x="430.00" y="517.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">主题展厅</text>
+  <text x="430.00" y="535.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">27 m²</text>
+  <text x="430.00" y="671.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">茶室</text>
+  <text x="430.00" y="689.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">36 m²</text>
+  <text x="1046.00" y="517.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">手作工坊</text>
+  <text x="1046.00" y="535.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">21 m²</text>
+  <text x="1046.00" y="671.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">展售</text>
+  <text x="1046.00" y="689.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">28 m²</text>
+  <text x="342.00" y="341.00" fill="#6d7268" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">档案室</text>
+  <text x="342.00" y="359.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">25 m²</text>
+  <text x="540.00" y="289.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">无障碍卫生间</text>
+  <text x="540.00" y="302.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">10 m²</text>
+  <text x="540.00" y="399.00" fill="#6d7268" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">设备间</text>
+  <text x="540.00" y="412.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">10 m²</text>
+  <text x="969.00" y="341.00" fill="#6d7268" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">备餐间</text>
+  <text x="969.00" y="359.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">17.5 m²</text>
+  <text x="1123.00" y="341.00" fill="#6d7268" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">管理用房</text>
+  <text x="1123.00" y="359.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">17.5 m²</text>
+  <text x="760.00" y="671.60" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">古樟庭院</text>
+  <text x="760.00" y="687.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">42 m² · 保留香樟</text>
+  <text x="760.00" y="460.40" fill="#202820" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">入口玻璃门 4.8m / 净口 2.4m</text>
+  <text x="566.40" y="682.60" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">茶室门净宽 1.6m</text>
+  <text x="566.40" y="695.80" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">树池南缘至门垛净距 1.35m</text>
+  <line x1="232.00" y1="224.00" x2="232.00" y2="104.00" stroke="#747b70" stroke-width="0.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="224.00" x2="1200.00" y2="104.00" stroke="#747b70" stroke-width="0.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="104.00" x2="1200.00" y2="104.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="100.00" x2="232.00" y2="108.00" stroke="#202820" stroke-width="1" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="100.00" x2="1200.00" y2="108.00" stroke="#202820" stroke-width="1" stroke-linecap="butt"  opacity="1"/>
+  <text x="716.00" y="97.00" fill="#202820" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1">22 000</text>
+  <line x1="232.00" y1="226.00" x2="232.00" y2="128.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="628.00" y1="226.00" x2="628.00" y2="128.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="892.00" y1="226.00" x2="892.00" y2="128.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="226.00" x2="1200.00" y2="128.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="128.00" x2="1200.00" y2="128.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="232.00" y1="124.00" x2="232.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="628.00" y1="124.00" x2="628.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="430.00" y="122.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">9 000</text>
+  <line x1="628.00" y1="124.00" x2="628.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="892.00" y1="124.00" x2="892.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="760.00" y="122.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">6 000</text>
+  <line x1="892.00" y1="124.00" x2="892.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="1200.00" y1="124.00" x2="1200.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="1046.00" y="122.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">7 000</text>
+  <line x1="1200.00" y1="124.00" x2="1200.00" y2="132.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="222.00" y1="236.00" x2="76.00" y2="236.00" stroke="#747b70" stroke-width="0.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="222.00" y1="764.00" x2="76.00" y2="764.00" stroke="#747b70" stroke-width="0.6" stroke-linecap="butt"  opacity="1"/>
+  <line x1="76.00" y1="236.00" x2="76.00" y2="764.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="72.00" y1="236.00" x2="80.00" y2="236.00" stroke="#202820" stroke-width="1" stroke-linecap="butt"  opacity="1"/>
+  <line x1="72.00" y1="764.00" x2="80.00" y2="764.00" stroke="#202820" stroke-width="1" stroke-linecap="butt"  opacity="1"/>
+  <text x="68.00" y="500.00" fill="#202820" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="middle" opacity="1" transform="rotate(-90 68.00 500.00)">12 000</text>
+  <line x1="224.00" y1="236.00" x2="55.00" y2="236.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="224.00" y1="456.00" x2="55.00" y2="456.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="224.00" y1="764.00" x2="55.00" y2="764.00" stroke="#747b70" stroke-width="0.5" stroke-linecap="butt"  opacity="1"/>
+  <line x1="55.00" y1="236.00" x2="55.00" y2="764.00" stroke="#202820" stroke-width="0.8" stroke-linecap="butt"  opacity="1"/>
+  <line x1="51.00" y1="236.00" x2="59.00" y2="236.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="51.00" y1="456.00" x2="59.00" y2="456.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="48.00" y="346.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1" transform="rotate(-90 48.00 346.00)">5 000</text>
+  <line x1="51.00" y1="456.00" x2="59.00" y2="456.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <line x1="51.00" y1="764.00" x2="59.00" y2="764.00" stroke="#202820" stroke-width="0.9" stroke-linecap="butt"  opacity="1"/>
+  <text x="48.00" y="610.00" fill="#202820" font-size="10" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1" transform="rotate(-90 48.00 610.00)">7 000</text>
+  <text x="1239.60" y="918.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">+0.900 室内完成面</text>
+  <text x="108.80" y="918.00" fill="#747b70" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">±0.000 室外地坪</text>
+  <line x1="1213.20" y1="915.00" x2="1233.00" y2="915.00" stroke="#747b70" stroke-width="0.6" stroke-linecap="butt"  opacity="1"/>
+  <text x="1372.00" y="122.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="2">图例</text><text x="1372.00" y="137.00" fill="#747b70" font-size="8" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2">LEGEND</text>
+  <rect x="1372.00" y="156.00" width="18.00" height="12.00" rx="0" fill="#2b352d" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="166.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">墙体（剖切）</text>
+  <rect x="1372.00" y="179.00" width="18.00" height="12.00" rx="0" fill="#f4f0e6" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="189.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">室内地面</text>
+  <rect x="1372.00" y="202.00" width="18.00" height="12.00" rx="0" fill="url(#pStone)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="212.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">庭院 / 铺地</text>
+  <rect x="1372.00" y="225.00" width="18.00" height="12.00" rx="0" fill="url(#pWater)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="235.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">水镜</text>
+  <rect x="1372.00" y="248.00" width="18.00" height="12.00" rx="0" fill="url(#pFoliage)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="258.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">树冠投影</text>
+  <rect x="1372.00" y="271.00" width="18.00" height="12.00" rx="0" fill="url(#pPlanter)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="281.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">花池 / 种植</text>
+  <rect x="1372.00" y="294.00" width="18.00" height="12.00" rx="0" fill="#698d99" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="304.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">玻璃</text>
+  <text x="1372.00" y="329.00" fill="#202820" font-size="12" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="2">材料</text><text x="1372.00" y="344.00" fill="#747b70" font-size="8" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="2">MATERIALS</text>
+  <rect x="1372.00" y="361.00" width="18.00" height="12.00" rx="0" fill="url(#pEarth)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="371.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">夯土</text>
+  <rect x="1372.00" y="384.00" width="18.00" height="12.00" rx="0" fill="#e2d8c5" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="394.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">石灰抹灰</text>
+  <rect x="1372.00" y="407.00" width="18.00" height="12.00" rx="0" fill="url(#pRoof)" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="417.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">深灰钛锌板</text>
+  <rect x="1372.00" y="430.00" width="18.00" height="12.00" rx="0" fill="#b07d49" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="440.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">白橡木</text>
+  <rect x="1372.00" y="453.00" width="18.00" height="12.00" rx="0" fill="#96948a" stroke="#27312a" stroke-width="0.7"  opacity="1"/>
+  <text x="1398.00" y="463.00" fill="#202820" font-size="9.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">本地青石</text>
+  <g id="north">
+    <circle cx="1540" cy="140" r="24" fill="none" stroke="#202820" stroke-width="1"/>
+    <path d="M1540 120 L1547 145 L1540 141 L1533 145 Z" fill="#202820"/>
+    <text x="1540" y="180" text-anchor="middle" font-family='"Segoe UI",sans-serif' font-size="11" fill="#202820" letter-spacing="1">N</text>
+  </g>
+  <text x="1372.00" y="770.00" fill="#747b70" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1" letter-spacing="1.5">比例尺 SCALE</text><rect x="1372.00" y="780.00" width="44.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1416.00" y="780.00" width="44.00" height="5.00" rx="0" fill="#fbfaf6" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1460.00" y="780.00" width="44.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1504.00" y="780.00" width="44.00" height="5.00" rx="0" fill="#fbfaf6" stroke="#202820" stroke-width="0.8"  opacity="1"/><rect x="1548.00" y="780.00" width="22.00" height="5.00" rx="0" fill="#202820" stroke="#202820" stroke-width="0.8"  opacity="1"/><text x="1372.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">0</text><text x="1416.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">1</text><text x="1460.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">2</text><text x="1504.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">3</text><text x="1548.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">4</text><text x="1570.00" y="799.00" fill="#202820" font-size="9" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="middle" opacity="1">m</text>
+  <text x="1372.00" y="852.00" fill="#202820" font-size="11" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="600" text-anchor="start" opacity="1" letter-spacing="1.5">说明 NOTES</text>
+  <text x="1372.00" y="874.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">1. 尺寸以毫米计，标高以米计；图中尺寸为轴线/洞口尺寸。</text>
+  <text x="1372.00" y="891.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">2. 室内完成面 +0.900；庭院与门厅同标高，不设台阶。</text>
+  <text x="1372.00" y="908.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">3. 公共门均为开启或推拉状态；闭门为后勤房间门。</text>
+  <text x="1372.00" y="925.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">4. 月拱门净宽 3.4m，拱顶 +4.800；照壁顶 +5.000。</text>
+  <text x="1372.00" y="942.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">5. 坡道 1:12，净宽 2.4m，总长 10.8m，高差 0.9m。</text>
+  <text x="1372.00" y="959.00" fill="#747b70" font-size="8.5" font-family='"Segoe UI","Microsoft YaHei","Noto Sans SC",sans-serif' font-weight="400" text-anchor="start" opacity="1">6. 南侧两翼为双坡屋面，北侧体量为种植平屋面；详见剖面。</text>
+  <g id="title-block">
+    <rect x="90" y="990" width="1420" height="150" fill="#fbfaf6" stroke="#27312a" stroke-width="1.4"/>
+    <line x1="90" y1="1050" x2="1510" y2="1050" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="570" y1="990" x2="570" y2="1140" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="1330" y1="990" x2="1330" y2="1140" stroke="#27312a" stroke-width="0.8"/>
+    <line x1="1180" y1="1050" x2="1330" y2="1050" stroke="#27312a" stroke-width="0.8"/>
+    <text x="120" y="1025" font-family='"Songti SC","SimSun",serif' font-size="30" fill="#202820" letter-spacing="6">首层平面图</text>
+    <text x="122" y="1068" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="2.3">GROUND FLOOR PLAN</text>
+    <text x="122" y="1104" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">原创设计题面素材 · 2026.06 · 单位：米</text>
+    <text x="122" y="1125" font-family='"Microsoft YaHei",sans-serif' font-size="10" fill="#747b70" opacity="0.85">本图不用于施工；空间尺寸、标高与洞口以配套数据表和参考实现核验为准。</text>
+    <text x="600" y="1027" font-family='"Microsoft YaHei",sans-serif' font-size="16" fill="#202820">首层平面图</text>
+    <text x="600" y="1058" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="1.8">GROUND FLOOR PLAN</text>
+    <text x="600" y="1094" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">比例 1:100 · A3 横向打印适配</text>
+    <text x="600" y="1117" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">图号 XSC-A-01</text>
+    <text x="1355" y="1027" font-family='"Segoe UI",sans-serif' font-size="11" fill="#747b70" letter-spacing="1.6">SHEET</text>
+    <text x="1355" y="1060" font-family='"Segoe UI",sans-serif' font-size="26" fill="#202820">XSC-A-01</text>
+    <text x="1355" y="1096" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">授权：CC BY 4.0</text>
+    <text x="1355" y="1118" font-family='"Microsoft YaHei",sans-serif' font-size="11" fill="#747b70">参考代码：MIT</text>
+  </g>
+</svg>

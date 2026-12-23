@@ -1,0 +1,24 @@
+{
+  "name": "xishan-visitor-centre-reference",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "溪山访客中心：建筑漫游 Visual Coding 参考实现（原创题面）",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "test": "node --test tests/*.test.js",
+    "test:e2e": "node scripts/e2e.mjs",
+    "drawings": "node scripts/generate-drawings.mjs",
+    "check": "npm run test && npm run build && npm run test:e2e"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "playwright-core": "1.56.1",
+    "vite": "7.1.7"
+  }
+}

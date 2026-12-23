@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#17211b" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta name="description" content="溪山访客中心：22×12m 庭院式建筑的三维建筑漫游，自由行走、总览、90 秒导览、剖切与日照。" />
+    <title>溪山访客中心 · 建筑漫游</title>
+  </head>
+  <body>
+    <div id="scene" aria-label="溪山访客中心三维场景"></div>
+
+    <div class="hud" id="hud">
+      <header class="topbar">
+        <div class="brand" aria-label="项目名称">
+          <span class="brand-mark" aria-hidden="true">溪</span>
+          <span class="brand-text">
+            <strong>溪山访客中心</strong>
+            <small>XISHAN VALLEY VISITOR CENTRE · 222 m²</small>
+          </span>
+        </div>
+
+        <nav class="mode-tabs" aria-label="查看模式">
+          <button type="button" data-mode="walk" class="is-active" aria-pressed="true">自由漫游</button>
+          <button type="button" data-mode="orbit" aria-pressed="false">总览</button>
+          <button type="button" data-mode="tour" aria-pressed="false">导览</button>
+        </nav>
+
+        <button type="button" class="icon-btn info-toggle" id="infoToggle" aria-expanded="false" aria-controls="infoPanel">
+          <span class="info-dot" aria-hidden="true"></span> 数据
+        </button>
+      </header>
+
+      <aside class="info-panel" id="infoPanel" aria-label="场地与建筑数据">
+        <div class="info-head">
+          <span class="eyebrow">ORIGINAL DESIGN · 2026</span>
+          <button type="button" class="panel-close" id="infoClose" aria-label="关闭数据面板">×</button>
+        </div>
+        <h2>一座向茶山打开的院子</h2>
+        <p>通长北体量容纳接待与后勤，两翼双坡向院落落下。月拱门、古樟与水镜，让 42 m² 的庭院成为建筑真正的客厅。</p>
+        <div class="stats">
+          <div><span>建筑面积</span><strong>222 <em>m²</em></strong></div>
+          <div><span>庭院</span><strong>42 <em>m²</em></strong></div>
+          <div><span>檐口 / 屋脊</span><strong>4.4 / 6.2 <em>m</em></strong></div>
+          <div><span>入口净宽</span><strong>3.4 <em>m</em></strong></div>
+        </div>
+        <div class="rule"></div>
+        <ul class="facts">
+          <li><i class="swatch swatch-earth"></i>入口照壁与花池：夯土</li>
+          <li><i class="swatch swatch-oak"></i>屋面封檐、吊顶与家具：白橡</li>
+          <li><i class="swatch swatch-zinc"></i>双坡屋面：深灰钛锌板</li>
+          <li><i class="swatch swatch-stone"></i>台地、庭院与水池：本地青石</li>
+        </ul>
+        <div class="rule"></div>
+        <p class="fine">无障碍路线：南侧坡道 1:12（净宽 2.4 m）→ 月拱门 → 同标高庭院 → 2.4 m 入口 → 室内。无障碍卫生间门净宽 1.0 m，回转直径 1.5 m。</p>
+        <div class="credit">原创题面 · 未使用第三方模型、贴图或字体 · 代码 MIT / 文本与图纸 CC BY 4.0</div>
+      </aside>
+
+      <div class="walk-hint" id="walkHint">
+        <span class="key-row"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 行走</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span>按住鼠标拖动环顾</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span><kbd>Shift</kbd> 快走</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span><kbd>Q</kbd><kbd>E</kbd> 转向</span>
+      </div>
+
+      <div class="tour-caption" id="tourCaption" hidden>
+        <div class="tour-title" id="tourTitle"></div>
+        <p id="tourText"></p>
+        <div class="tour-controls">
+          <button type="button" id="tourPlay" class="text-btn">暂停</button>
+          <button type="button" id="tourReplay" class="text-btn">重播</button>
+          <span class="tour-progress"><i id="tourBar"></i></span>
+          <span id="tourTime" class="tour-time">0:00 / 1:30</span>
+        </div>
+      </div>
+
+      <div class="bottom-dock">
+        <div class="sun-control">
+          <label for="sunSlider" class="control-label">
+            <span class="sun-icon" aria-hidden="true">☀</span> 日照
+          </label>
+          <input id="sunSlider" type="range" min="7" max="18" step="0.1" value="10.5" aria-label="太阳时间" />
+          <output id="sunTime" for="sunSlider">10:30</output>
+        </div>
+        <div class="dock-actions">
+          <button type="button" class="chip" id="labelToggle" aria-pressed="false">标注</button>
+          <button type="button" class="chip" id="sectionToggle" aria-pressed="false">剖切</button>
+          <button type="button" class="chip" id="resetBtn">重置</button>
+        </div>
+      </div>
+
+      <div class="touch-pad" id="touchPad" aria-label="移动控制">
+        <button type="button" data-move="forward" aria-label="前进">↑</button>
+        <button type="button" data-move="left" aria-label="左移">←</button>
+        <button type="button" data-move="back" aria-label="后退">↓</button>
+        <button type="button" data-move="right" aria-label="右移">→</button>
+      </div>
+
+      <div class="loading" id="loading">
+        <div class="loading-inner">
+          <span class="loading-kicker">XISHAN VALLEY</span>
+          <h1>溪山访客中心</h1>
+          <p>正在搭建 222 m² 的院子与茶山……</p>
+          <span class="loading-bar"><i></i></span>
+        </div>
+      </div>
+    </div>
+    <div class="fade" id="fade" aria-hidden="true"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
