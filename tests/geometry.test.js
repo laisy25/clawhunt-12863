@@ -160,6 +160,7 @@ test('场地树、树池、水池与步道不相互侵占主要通行带', () =>
   for (const tree of SITE_TREES) {
     assert.ok(!(tree.x > SITE.terrace.xMin - 1 && tree.x < SITE.terrace.xMax + 1 && tree.z > SITE.terrace.zMin - 1 && tree.z < SITE.terrace.zMax + 1), `场地树 ${tree.seed} 侵入台地`);
   }
+  assert.ok(SITE_TREES.length >= 8, '场地乔木应至少 8 株（不含庭院古樟）');
 });
 
 test('图纸标注、导览和题面核验值完整', () => {
