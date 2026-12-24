@@ -8,7 +8,7 @@
 | 项 | 值 |
 |---|---|
 | 操作系统 | Microsoft Windows 11 家庭版 中文版，10.0.26300（64 位） |
-| Node.js | v24.14.0 |
+| Node.js | v24.14.0（`package.json` 的 `engines` / `.nvmrc` 固定为 Vite 7 兼容范围 `^20.19.0 || >=22.12.0`；本机版本 24.14.0） |
 | npm | 11.9.0 |
 | 浏览器 | Google Chrome 159.0.8154.113（Playwright-core 1.56.1 驱动，Headless） |
 | WebGL | WebGL2（Headless 下使用 `--enable-unsafe-swiftshader`） |

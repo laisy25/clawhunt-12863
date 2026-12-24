@@ -31,7 +31,7 @@ npm run sample:test
 # 输出 13 项检查；报告写入 samples/tea-pavilion/test-report.json
 ```
 
-需要 Node ≥ 20 与本机 Chrome/Chromium；可用 `CHROME_PATH` 指定浏览器。第一次运行已在 Windows 11 + Node 24.14.0 + Chrome 159.0.8154.113（Headless + SwiftShader）下实测通过。
+需要 Node 20.19+ 或 22.12+（Vite 7 的 `engines` 要求，本机实测 24.14.0）与本机 Chrome/Chromium；可用 `CHROME_PATH` 指定浏览器。第一次运行已在 Windows 11 + Node 24.14.0 + Chrome 159.0.8154.113（Headless + SwiftShader）下实测通过。
 
 ## 实测结果
 

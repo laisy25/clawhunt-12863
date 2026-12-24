@@ -5,6 +5,9 @@
   "type": "module",
   "description": "溪山访客中心：建筑漫游 Visual Coding 参考实现（原创题面）",
   "license": "MIT",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 5173",
     "build": "vite build",
