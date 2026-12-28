@@ -265,13 +265,14 @@ export const ACCESS_CHECKS = {
 };
 
 export const ARCHIVE_SHELF = {
-  // 档案室与卫生间之间是 archive-wc 墙（x=-6，厚 0.24 m）。整组书架从墙内移到档案室侧，
-  // 东侧面留 0.02 m 灰缝，避免与档案室侧墙面（x=-6.12）共面产生 z-fighting。
-  backCenterX: -6.51,
+  // 档案室与卫生间之间是 archive-wc 墙（x=-6，厚 0.24 m，档案室侧内面 x=-6.12）。
+  // 背板靠近墙（东面 -6.1425，留 0.0225 m 灰缝），层板和书向西（档案室）伸出；
+  // 书架组整体位于档案室侧，东侧不进入墙体，也不与墙面共面产生 z-fighting。
+  backCenterX: -6.16,
   backThickness: 0.035,
-  shelfCenterOffset: 0.19,
+  shelfCenterOffset: -0.1975,
   shelfWidth: 0.36,
-  bookCenterOffset: 0.1,
+  bookCenterOffset: -0.19,
   bookWidth: 0.24,
 };
 

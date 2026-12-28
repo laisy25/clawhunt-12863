@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-28T13:52:34.331Z",
+  "runAt": "2026-12-28T14:11:22.466Z",
   "environment": {
     "node": "v24.14.0",
     "platform": "win32",
@@ -57,7 +57,7 @@
     {
       "name": "墙体碰撞有效（继续前进不再穿墙）",
       "pass": true,
-      "detail": "-5.551 → -5.551"
+      "detail": "-5.552 → -5.552"
     },
     {
       "name": "重置恢复南侧起点、默认日照与全部开关",
@@ -127,12 +127,12 @@
     {
       "name": "末帧点击重播可重新开始",
       "pass": true,
-      "detail": "elapsed=0.42"
+      "detail": "elapsed=0.41"
     },
     {
       "name": "6 个公共空间均可从南侧入口步行到达（0.12m 网格，0.26m 半径）",
       "pass": true,
-      "detail": "reached=6/6, 24ms"
+      "detail": "reached=6/6, 16ms"
     },
     {
       "name": "渲染预算：draw calls ≤ 260",
@@ -187,7 +187,7 @@
     {
       "name": "移动端方向键可驱动行走",
       "pass": true,
-      "detail": "20.60 → 18.57"
+      "detail": "20.60 → 18.58"
     },
     {
       "name": "桌面端无未捕获页面异常",
@@ -214,7 +214,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 216.8,
+      "fps": 217.8,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -239,14 +239,14 @@
       "fps": 240,
       "walk": {
         "x": 1,
-        "z": -5.55080000000003,
+        "z": -5.5516000000000005,
         "yaw": 0,
         "pitch": 0
       },
       "camera": [
         1,
         2.52,
-        -5.551
+        -5.552
       ],
       "fov": 55
     },
@@ -258,7 +258,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 239.9,
+      "fps": 240,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -315,7 +315,7 @@
         "tourElapsed": 45,
         "tourPlaying": false,
         "tourShot": 4,
-        "fps": 225,
+        "fps": 224,
         "walk": {
           "x": 1,
           "z": 20.6,
@@ -370,11 +370,11 @@
           "reachable": true
         }
       ],
-      "ms": 24
+      "ms": 16
     },
     "render": {
       "ready": true,
-      "fps": 235,
+      "fps": 238,
       "calls": 151,
       "triangles": 50438,
       "geometries": 133,
@@ -518,5 +518,5 @@
   "failed": 0,
   "total": 39,
   "ok": true,
-  "finishedAt": "2026-12-28T13:53:10.570Z"
+  "finishedAt": "2026-12-28T14:11:58.353Z"
 }
