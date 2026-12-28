@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-28T13:28:41.798Z",
+  "runAt": "2026-12-28T13:52:34.331Z",
   "environment": {
     "node": "v24.14.0",
     "platform": "win32",
@@ -127,12 +127,12 @@
     {
       "name": "末帧点击重播可重新开始",
       "pass": true,
-      "detail": "elapsed=0.41"
+      "detail": "elapsed=0.42"
     },
     {
       "name": "6 个公共空间均可从南侧入口步行到达（0.12m 网格，0.26m 半径）",
       "pass": true,
-      "detail": "reached=6/6, 19ms"
+      "detail": "reached=6/6, 24ms"
     },
     {
       "name": "渲染预算：draw calls ≤ 260",
@@ -187,7 +187,7 @@
     {
       "name": "移动端方向键可驱动行走",
       "pass": true,
-      "detail": "20.60 → 18.56"
+      "detail": "20.60 → 18.57"
     },
     {
       "name": "桌面端无未捕获页面异常",
@@ -214,7 +214,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 220.8,
+      "fps": 216.8,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -239,7 +239,7 @@
       "fps": 240,
       "walk": {
         "x": 1,
-        "z": -5.550800000000044,
+        "z": -5.55080000000003,
         "yaw": 0,
         "pitch": 0
       },
@@ -258,7 +258,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 240,
+      "fps": 239.9,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -315,7 +315,7 @@
         "tourElapsed": 45,
         "tourPlaying": false,
         "tourShot": 4,
-        "fps": 240,
+        "fps": 225,
         "walk": {
           "x": 1,
           "z": 20.6,
@@ -370,11 +370,11 @@
           "reachable": true
         }
       ],
-      "ms": 19
+      "ms": 24
     },
     "render": {
       "ready": true,
-      "fps": 237,
+      "fps": 235,
       "calls": 151,
       "triangles": 50438,
       "geometries": 133,
@@ -507,6 +507,7 @@
     "docs/images/03-section.png",
     "docs/images/06-overview-1630.png",
     "docs/images/04-tour-gallery.png",
+    "docs/images/07-wc-west-wall.png",
     "docs/images/05-mobile-walk.png",
     "docs/images/05b-mobile-orbit.png"
   ],
@@ -517,5 +518,5 @@
   "failed": 0,
   "total": 39,
   "ok": true,
-  "finishedAt": "2026-12-28T13:29:15.130Z"
+  "finishedAt": "2026-12-28T13:53:10.570Z"
 }

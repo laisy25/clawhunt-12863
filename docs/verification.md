@@ -1,7 +1,7 @@
 # 验证记录
 
 记录时间：2026-12-28（Asia/Shanghai）
-版本：v1.2（交付 tag；对应根目录 `package.json` 中 `xishan-visitor-centre-reference@1.0.0` 的 npm 包版本）
+版本：v1.3（交付 tag；根目录 `package.json` 包版本为 1.3.0）
 
 ## 1. 环境
 
@@ -19,10 +19,10 @@
 ```powershell
 npm ci --no-audit --no-fund          # added 16 packages in 6s
 npm test                             # 9 tests, 9 pass
-npm run build                        # built in 1.55s
+npm run build                        # built in 1.54s
 npm run sample:test                  # 13 checks, 13 pass（独立能力样例）
 npm run test:e2e                     # 39 checks, 39 pass
-npm run verify:manifest              # 56/56 files matched
+npm run verify:manifest              # 59/59 files matched
 ```
 
 本节是本次最终交付树的复验记录。E2E 会自行启动 Vite preview（临时端口 4317），测试结束后关闭；不需要保留另一个常驻服务。
@@ -38,12 +38,12 @@ npm run verify:manifest              # 56/56 files matched
 | `npm test` | 9 / 9 PASS |
 | `npm run test:e2e` | 39 / 39 PASS |
 | `npm run sample:test` | 13 / 13 PASS（能力附件，不进入本单验收） |
-| `npm run verify:manifest` | 56 / 56 文件哈希匹配 |
+| `npm run verify:manifest` | 59 / 59 文件哈希匹配 |
 | 控制台 error 级消息 | 0 |
 | 未捕获页面异常（桌面 + 移动） | 0 |
 | 运行时外部网络请求 | 0 |
 | `E2E` 报告 `ok` | `true` |
-| 报告时间 | 2026-12-28T13:28:41Z（本机 2026-12-28 21:28 +08:00） |
+| 报告时间 | 2026-12-28T13:52:34Z（本机 2026-12-28 21:52 +08:00） |
 
 ### 3.1 单元测试（9 项）
 
@@ -51,7 +51,7 @@ npm run verify:manifest              # 56/56 files matched
 2. 10 个房间面积、边界、与庭院不重叠、合计 222 m²；
 3. 公共房间（门厅、展厅、茶室、工坊、展售、无障碍卫生间）齐全；
 4. 所有墙洞落在家墙内、洞高不超墙高、同墙洞口不重叠；
-5. 关键净宽与数据表一致（入口 2.4 m、展厅 1.5 m、茶室 1.6 m、工坊 1.4 m、展售 1.6 m、卫生间 1.0 m）；
+5. 关键净宽与数据表一致（入口 2.4 m、展厅 1.5、茶室 1.6、工坊 1.4、展售 1.6、卫生间 1.0）；另断言档案室书架/书籍不进入 archive-wc 墙体（防共面 z-fighting）；
 6. 门洞与坡道满足无障碍设定（1:12、净宽 2.4 m、长 10.8 m、高差 0.9 m）；
 7. 月拱门、檐口、屋脊、剖切高度自洽；
 8. 树池/水镜/步道不侵占主要通行带；树池南缘至茶室门垛净距 ≥ 1.2 m（实际 1.35 m）；
@@ -67,10 +67,10 @@ npm run verify:manifest              # 56/56 files matched
 - **剖切**：开启时 `capsVisible=true`、36 个建筑材质挂载裁剪平面，切面盖板材质不参与裁剪（`sectionCapClipped=0`）；墙顶盖板连续，关闭恢复。
 - **日照**：滑杆设为 16.5，状态 `hour=16.5`，界面时间“16:30”。
 - **90 秒导览**：入场自动播放；0:45 位于第 5 段“主题展厅”，时间“0:45 / 1:30”；89.9 s 为第 8 段“山谷剖面”；播放到 90 s 停止并出现“重播”；点击后从头播放；结束时时间戳停在 90。
-- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 19 ms。
+- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 24 ms。
 - **渲染预算**：151 draw calls（门槛 260/300）；50,438 triangles（门槛 150k）；20 textures；初始总览 geometries 90，开过剖切后为 133（切面盖板等延迟创建）；39 组合并、合并 777/794 个网格。
 - **无外部依赖**：请求均同源；无 CDN、在线字体或远程 API。
-- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.56；总览自动采用 FOV 60、机位 (28, 21, 38)。
+- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.57；总览自动采用 FOV 60、机位 (28, 21, 38)。
 - **错误检查**：桌面/移动端 `pageerror` 0；控制台 error 0。
 
 完整 39 条检查名称、每条结果与诊断指标见 [test-report.json](test-report.json)。关键字段：`ok=true`、`passed=39`、`failed=0`、`metrics.render.calls=151`、`metrics.reachability.reached=6`。买方补充 L1–L4 的逐条对照与光照预览见 [lighting-preview.md](lighting-preview.md) 与 `rubric.md` 第 6 节。
@@ -81,11 +81,11 @@ npm run verify:manifest              # 56/56 files matched
 
 | 产物 | 原始 | gzip |
 |---|---:|---:|
-| `dist/assets/index-*.js` | 628.94 kB | **168.93 kB** |
+| `dist/assets/index-*.js` | 629.13 kB | **169.01 kB** |
 | `dist/assets/index-*.css` | 14.24 kB | **3.76 kB** |
 | `dist/index.html` | 5.91 kB | 2.29 kB |
 
-初始 JS+CSS gzip 合计约 **172.7 kB**，低于 350 KB 的预算。bundle 内已包含 Three.js 与程序化场景代码；运行时不再下载。
+初始 JS+CSS gzip 合计约 **172.8 kB**，低于 350 KB 的预算。bundle 内已包含 Three.js 与程序化场景代码；运行时不再下载。
 
 ## 5. 截图与固定机位
 
@@ -96,6 +96,7 @@ npm run verify:manifest              # 56/56 files matched
 | [02b-overview-labels.png](images/02b-overview-labels.png) | 同上，开启 8 个标注：3D 编号点 + 左侧清单 |
 | [03-section.png](images/03-section.png) | 总览，水平剖切 1.35 m（室内完成面以上），墙顶盖板不参与裁剪 |
 | [06-overview-1630.png](images/06-overview-1630.png) | 总览同一机位，日照 16:30（光照预览）；买方补充 L1 证据 |
+| [07-wc-west-wall.png](images/07-wc-west-wall.png) | 无障碍卫生间西墙固定复验：书架退入档案室后的墙面 |
 | [04-tour-gallery.png](images/04-tour-gallery.png) | 导览 0:45 第 5 段“主题展厅” |
 | [05-mobile-walk.png](images/05-mobile-walk.png) | 390×844 移动端自由漫游 |
 | [05b-mobile-orbit.png](images/05b-mobile-orbit.png) | 390×844 移动端总览 |

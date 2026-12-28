@@ -122,8 +122,8 @@
 | A1–A4 | [docs/verification.md](docs/verification.md)、[docs/test-report.json](docs/test-report.json) |
 | B1–B7 | 图纸、`src/data.js`、单元测试、E2E、剖面截图 |
 | C1–C10 | E2E 39 项（`docs/test-report.json`）及 `docs/images/` |
-| D1–D6 | 固定机位截图 `docs/images/01`、`02`、`03`、`04`、`05`；由评审者人工判定 |
-| E1–E5 | E2E 诊断（151 calls、50,438 triangles、JS 168.63 KB gzip + CSS 3.56 KB gzip）、测试报告、锁文件与固定种子 |
+| D1–D6 | 固定机位截图 `docs/images/01`、`02`、`02b`、`03`、`04`、`06`、`07`；由评审者人工判定 |
+| E1–E5 | E2E 诊断（151 calls、50,438 triangles、JS 169.01 KB gzip + CSS 3.76 KB gzip）、测试报告、锁文件与固定种子 |
 
 > 说明：本 rubric 与参考实现由同一项目组编写并本机自检；视觉 D 类条目仍应由独立评审者按固定机位判断。自检结果不等同于独立专业评审。
 

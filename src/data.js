@@ -264,6 +264,17 @@ export const ACCESS_CHECKS = {
   wcTurningCircleDiameter: 1.5,
 };
 
+export const ARCHIVE_SHELF = {
+  // 档案室与卫生间之间是 archive-wc 墙（x=-6，厚 0.24 m）。整组书架从墙内移到档案室侧，
+  // 东侧面留 0.02 m 灰缝，避免与档案室侧墙面（x=-6.12）共面产生 z-fighting。
+  backCenterX: -6.51,
+  backThickness: 0.035,
+  shelfCenterOffset: 0.19,
+  shelfWidth: 0.36,
+  bookCenterOffset: 0.1,
+  bookWidth: 0.24,
+};
+
 export const LABELS = [
   { id: 'gate', text: '月拱门', sub: '净宽 3.4 m · 净高 3.9 m', pos: [1.7, 4.35, 6.1] },
   { id: 'courtyard', text: '古樟庭院', sub: '42 ㎡ · 树池坐凳', pos: [0.9, 2.0, 2.8] },

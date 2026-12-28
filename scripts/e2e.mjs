@@ -323,6 +323,14 @@ try {
   check('静态合并生效（合并了 700+ 个原网格）', diag.merge && diag.merge.mergedMeshes >= 700, JSON.stringify(diag.merge));
   check('页面未加载任何外部网络资源', report.externalRequests.length === 0, report.externalRequests.join(', '));
 
+  // 无障碍卫生间西墙固定复验机位：档案室书架退入档案室后，不得再有共面条带。
+  await desktop.evaluate(() => window.__XISHAN__.teleport(-3.0, -4.7, Math.PI / 2));
+  await sleep(400);
+  await desktop.screenshot({ path: path.join(screenshotsDir, '07-wc-west-wall.png') });
+  report.artifacts.push('docs/images/07-wc-west-wall.png');
+  await desktop.click('#resetBtn');
+  await sleep(250);
+
   // ——— 移动端布局与触摸 ———
   mobileContext = await browser.newContext({
     viewport: { width: 390, height: 844 },

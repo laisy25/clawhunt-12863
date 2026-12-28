@@ -32,6 +32,7 @@
 | 26 | 数据/浏览器测试与结果 | `tests/geometry.test.js`、`scripts/e2e.mjs` | 9/9、39/39；`npm test`、`npm run test:e2e` | `docs/test-report.json` |
 | 27 | 来源、许可、字体/依赖边界 | `SOURCES.md`、`ASSETS-LICENSE.md`、`LICENSE` | 检索无外部图片/模型/字体；依赖版本锁定；双许可 | 源文件表 |
 | 28 | 独立能力附件（非本单验收） | `samples/tea-pavilion/` | `npm run sample:test` 13/13；0 外部请求 | `samples/tea-pavilion/screenshot*.png` |
+| 29 | 内装避免墙面穿模/共面（卫生间西墙） | `ARCHIVE_SHELF` 数据集、`src/scene.js` 书架退距 | 单元测试断言书架/书东侧面不越过 archive-wc 墙内面；E2E 固定机位截图 | `07-wc-west-wall.png` |
 
 ## 未覆盖 / 仅人工或未验证的项
 

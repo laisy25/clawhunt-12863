@@ -14,6 +14,7 @@ import {
   WALLS,
   RAMP,
   LABELS,
+  ARCHIVE_SHELF,
   LIGHTING,
   SITE,
   SITE_TREES,
@@ -1297,15 +1298,15 @@ function addWC(parent, mats) {
 }
 
 function addSupportRooms(parent, mats) {
-  // 档案室：东墙书架 + 阅览桌
-  const sx = -6.25;
-  box(parent, 0.035, 2.0, 4.0, mats.oakDark, sx, F + 1.0, -3.5, { unit: 0.7 });
+  // 档案室：靠西侧内墙的书架 + 阅览桌（书架整体在档案室一侧，不进入 archive-wc 墙体）
+  const sx = ARCHIVE_SHELF.backCenterX;
+  box(parent, ARCHIVE_SHELF.backThickness, 2.0, 4.0, mats.oakDark, sx, F + 1.0, -3.5, { unit: 0.7 });
   for (let i = 0; i < 5; i++) {
-    box(parent, 0.36, 0.045, 4.0, mats.oak, sx + 0.19, F + 0.15 + i * 0.44, -3.5, { unit: 0.8 });
+    box(parent, ARCHIVE_SHELF.shelfWidth, 0.045, 4.0, mats.oak, sx + ARCHIVE_SHELF.shelfCenterOffset, F + 0.15 + i * 0.44, -3.5, { unit: 0.8 });
     for (let j = 0; j < 6; j++) {
       if ((i + j) % 3 === 0) continue;
       const bw = 0.2 + ((i * 7 + j * 3) % 5) * 0.035;
-      box(parent, 0.24, 0.3 + ((i + j) % 3) * 0.03, bw, [mats.bookA, mats.bookB, mats.bookC, mats.bookD][(i + j) % 4], sx + 0.1, F + 0.34 + i * 0.44, -5.2 + j * 0.58, { cast: false, unit: 1.1 });
+      box(parent, ARCHIVE_SHELF.bookWidth, 0.3 + ((i + j) % 3) * 0.03, bw, [mats.bookA, mats.bookB, mats.bookC, mats.bookD][(i + j) % 4], sx + ARCHIVE_SHELF.bookCenterOffset, F + 0.34 + i * 0.44, -5.2 + j * 0.58, { cast: false, unit: 1.1 });
     }
   }
   box(parent, 1.5, 0.06, 0.75, mats.oak, -8.15, F + 0.74, -3.6, { unit: 0.7 });

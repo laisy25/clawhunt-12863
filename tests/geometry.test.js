@@ -16,6 +16,7 @@ import {
   LABELS,
   TOUR,
   LIGHTING,
+  ARCHIVE_SHELF,
   VERIFY,
 } from '../src/data.js';
 
@@ -110,6 +111,14 @@ test('关键净宽与数据表一致', () => {
   assert.ok(wcDoor, '无障碍卫生间门缺失');
   assert.equal(wcDoor.b - wcDoor.a, 1.0);
   assert.equal(expected['lobby-west'], 'wcDoorClearWidth');
+
+  const archiveWall = WALLS.find((w) => w.id === 'archive-wc');
+  assert.ok(archiveWall, '缺少档案室-卫生间隔墙');
+  const archiveSideFace = archiveWall.at - archiveWall.thickness / 2;
+  const shelfEastFace = ARCHIVE_SHELF.backCenterX + ARCHIVE_SHELF.shelfCenterOffset + ARCHIVE_SHELF.shelfWidth / 2;
+  const bookEastFace = ARCHIVE_SHELF.backCenterX + ARCHIVE_SHELF.bookCenterOffset + ARCHIVE_SHELF.bookWidth / 2;
+  assert.ok(shelfEastFace <= archiveSideFace - 0.02, `书架应整体退入档案室（东侧面 ${shelfEastFace}，墙内面 ${archiveSideFace}）`);
+  assert.ok(bookEastFace < archiveSideFace, `书籍不应进入 archive-wc 墙（东侧面 ${bookEastFace}）`);
 });
 
 test('门洞与坡道满足无障碍设定', () => {

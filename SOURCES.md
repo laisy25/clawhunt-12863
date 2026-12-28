@@ -9,7 +9,7 @@
 | 输入图纸 | `input/drawings/00–03*.svg`、`docs/images/drawing-*.png`、`input/design-data.json` | `scripts/generate-drawings.mjs` 从 `src/data.js` 自动生成；PNG 为渲染证据 | CC BY 4.0 | 是 |
 | 3D 几何 | 墙体、屋面、洞口、门窗、家具、树、地形、山体、路径 | `src/scene.js` 程序化生成，无外部模型 | 代码 MIT；生成物 CC BY 4.0 | 是 |
 | 贴图 | 夯土、抹灰、青石、白橡、钛锌、草、树皮、砖、铜牌、展览画、水法线等 | `src/textures.js` 用 Canvas 以固定种子绘制；无外部图片 | 代码 MIT；生成物 CC BY 4.0 | 是 |
-| 渲染与测试截图 | `docs/images/01…05b*.png`、`docs/images/drawing-*.png` | Chrome Headless 对生产构建/矢量图截图 | CC BY 4.0 | 是 |
+| 渲染与测试截图 | `docs/images/01…07*.png`、`docs/images/drawing-*.png` | Chrome Headless 对生产构建/矢量图截图 | CC BY 4.0 | 是 |
 | 测试数据 | `docs/test-report.json` 与单元测试期望 | 本机运行产生 | CC BY 4.0 | 是 |
 | 独立能力样例 | `samples/tea-pavilion/`：半亩茶亭的代码、截图、自检报告 | 2026-12-24 为本单投标新写；与本题四件套隔离，不是历史项目 | 代码 MIT；截图/文本 CC BY 4.0 | 是 |
 
