@@ -16,8 +16,8 @@ if (!existsSync(manifestPath)) {
   process.exit(1);
 }
 const lines = readFileSync(manifestPath, 'utf8').split(/\r?\n/).filter(Boolean);
+let matched = 0;
 let bad = 0;
-let checked = 0;
 for (const line of lines) {
   const m = line.match(/^([0-9a-f]{64})  (.+)$/);
   if (!m) {
@@ -32,11 +32,12 @@ for (const line of lines) {
     continue;
   }
   const actual = crypto.createHash('sha256').update(readFileSync(file)).digest('hex');
-  checked++;
   if (actual !== m[1]) {
     console.error('CHANGED', m[2]);
     bad++;
+    continue;
   }
+  matched++;
 }
-console.log(`manifest: ${checked}/${lines.length} files matched, ${bad} mismatch(es)`);
+console.log(`manifest: ${matched}/${lines.length} files matched, ${bad} mismatch(es)`);
 process.exitCode = bad ? 1 : 0;

@@ -1,6 +1,6 @@
 {
   "name": "xishan-visitor-centre-reference",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "private": true,
   "type": "module",
   "description": "溪山访客中心：建筑漫游 Visual Coding 参考实现（原创题面）",

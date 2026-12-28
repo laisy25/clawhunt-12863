@@ -1,7 +1,7 @@
 # 验证记录
 
 记录时间：2026-12-28（Asia/Shanghai）
-版本：v1.4（交付 tag；根目录 `package.json` 包版本为 1.4.0）
+版本：v1.5（交付 tag；根目录 `package.json` 包版本为 1.5.0）
 
 ## 1. 环境
 
@@ -17,10 +17,10 @@
 ## 2. 复现步骤（本次实际执行）
 
 ```powershell
-npm ci --no-audit --no-fund          # added 16 packages in 6s
+npm ci --no-audit --no-fund          # added 16 packages in 7s
 npm run verify:manifest              # 59/59 files matched（必须在测试前）
 npm test                             # 9 tests, 9 pass
-npm run build                        # built in 1.63s
+npm run build                        # built in 1.55s
 npm run sample:test                  # 13 checks, 13 pass（独立能力样例）
 npm run test:e2e                     # 39 checks, 39 pass
 ```
@@ -43,7 +43,7 @@ npm run test:e2e                     # 39 checks, 39 pass
 | 未捕获页面异常（桌面 + 移动） | 0 |
 | 运行时外部网络请求 | 0 |
 | `E2E` 报告 `ok` | `true` |
-| 报告时间 | 2026-12-28T14:11:22Z（本机 2026-12-28 22:11 +08:00） |
+| 报告时间 | 2026-12-28T14:24:30Z（本机 2026-12-28 22:24 +08:00） |
 
 ### 3.1 单元测试（9 项）
 
@@ -67,10 +67,10 @@ npm run test:e2e                     # 39 checks, 39 pass
 - **剖切**：开启时 `capsVisible=true`、36 个建筑材质挂载裁剪平面，切面盖板材质不参与裁剪（`sectionCapClipped=0`）；墙顶盖板连续，关闭恢复。
 - **日照**：滑杆设为 16.5，状态 `hour=16.5`，界面时间“16:30”。
 - **90 秒导览**：入场自动播放；0:45 位于第 5 段“主题展厅”，时间“0:45 / 1:30”；89.9 s 为第 8 段“山谷剖面”；播放到 90 s 停止并出现“重播”；点击后从头播放；结束时时间戳停在 90。
-- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 16 ms。
+- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 25 ms。
 - **渲染预算**：151 draw calls（门槛 260/300）；50,438 triangles（门槛 150k）；20 textures；初始总览 geometries 90，开过剖切后为 133（切面盖板等延迟创建）；39 组合并、合并 777/794 个网格。
 - **无外部依赖**：请求均同源；无 CDN、在线字体或远程 API。
-- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.58；总览自动采用 FOV 60、机位 (28, 21, 38)。
+- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.57；总览自动采用 FOV 60、机位 (28, 21, 38)。
 - **错误检查**：桌面/移动端 `pageerror` 0；控制台 error 0。
 
 完整 39 条检查名称、每条结果与诊断指标见 [test-report.json](test-report.json)。关键字段：`ok=true`、`passed=39`、`failed=0`、`metrics.render.calls=151`、`metrics.reachability.reached=6`。买方补充 L1–L4 的逐条对照与光照预览见 [lighting-preview.md](lighting-preview.md) 与 `rubric.md` 第 6 节。
