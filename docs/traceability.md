@@ -21,13 +21,13 @@
 | 15 | 材料体系：夯土、抹灰、钛锌、白橡、青石、玻璃、植被、水 | `src/textures.js` 全部程序化；`createMaterials()` | E2E 无外部请求；视觉 rubric D2 | 全部渲染截图、材料导则 |
 | 16 | 三模式：自由漫游、总览、8 段 90 秒导览 | `src/main.js` `walk/orbit/tour` 状态；`TOUR` | E2E 模式切换、总览缩放、导览 0:45 与 1:30；数据测试总时长 90s | `01`、`02`、`04` 截图 |
 | 17 | 自由漫游：WASD、Shift、Q/E、鼠标拖动、眼高 1.62m | `updateWalk()`、输入监听、`SITE.controls` | E2E 实际 Shift+W 6.8s、鼠标拖动改变朝向、碰撞；数据测试眼高 | `01` 截图 |
-| 18 | 移动端 390×844、四向触摸键、布局不重叠 | `style.css` 媒体查询、`touchMove` | E2E 布局测量、触摸 pointerdown 驱动 z 20.60→18.57、桌面/移动视口 | `05-mobile-walk.png`、`05b-mobile-orbit.png` |
+| 18 | 移动端 390×844、四向触摸键、布局不重叠 | `style.css` 媒体查询、`touchMove` | E2E 布局测量、触摸 pointerdown 驱动 z 20.60→18.56、桌面/移动视口 | `05-mobile-walk.png`、`05b-mobile-orbit.png` |
 | 19 | 日照 07:00–18:00，默认 10:30，阴影/天空变化 | `setHour()`、`getSunDirection()`、`Sky` | E2E 滑杆到 16:30、状态读数；`07`/`16:30` 自检截图 | `02-overview.png`、`docs/verification.md` |
 | 20 | 水平剖切 1.35m，去屋面/墙身上部，显示切面填充，可恢复 | `sectionPlane`、材质 `clippingPlanes`、`capsGroup`；切面盖板使用不参与裁剪的 `sectionCap` | E2E 开/关；诊断 `clippedMaterials=36`、`capsVisible`、`sectionCapClipped=0`；数据测试剖切高度 | `03-section.png` |
 | 21 | 8 个标注，可开关，名称与关键数据 | `LABELS`、8 个 CSS2D 编号锚点 + 左侧固定标注清单、`setLabels()` | 数据测试 8 个 label；E2E 开关后 8 个清单项 + 8 个编号点可见，DOM 包围盒两两无重叠 | `02b-overview-labels.png` |
 | 22 | 重置恢复起点、10:30、关闭标注/剖切、停止导览 | `resetBtn` 处理与 `reset()` | E2E 重置后状态断言 | — |
 | 23 | 运行时零外部网络；本地资源；无控制台 error | `index.html` 无外链；程序化材质；字体栈 | E2E 请求监听 0 外部，`consoleErrors=0`，`pageErrors=0`；SOURCES 检索 | `docs/test-report.json` |
-| 24 | 性能：≤300 draw calls、≤150k 三角面、≤350KB gzip | 静态合并 `mergeStaticGeometry()`；`build` 输出 | E2E 诊断 151 calls/50,438 tris；Vite 构建 JS 168.63KB gzip + CSS 3.56KB | `docs/verification.md` §4 |
+| 24 | 性能：≤300 draw calls、≤150k 三角面、≤350KB gzip | 静态合并 `mergeStaticGeometry()`；`build` 输出 | E2E 诊断 151 calls/50,438 tris；Vite 构建 JS 169.02KB gzip + CSS 3.76KB | `docs/verification.md` §4 |
 | 25 | 至少 8 株场地乔木（不含古樟）+ 远景层次 | `SITE_TREES`（10 株）、`addDistantForest`、`addMountainRidge` | 数据测试「…场地树…」内断言 `SITE_TREES.length >= 8`；视觉 rubric D4 | `02-overview.png`、总平面图 |
 | 26 | 数据/浏览器测试与结果 | `tests/geometry.test.js`、`scripts/e2e.mjs` | 9/9、39/39；`npm test`、`npm run test:e2e` | `docs/test-report.json` |
 | 27 | 来源、许可、字体/依赖边界 | `SOURCES.md`、`ASSETS-LICENSE.md`、`LICENSE` | 检索无外部图片/模型/字体；依赖版本锁定；双许可 | 源文件表 |
