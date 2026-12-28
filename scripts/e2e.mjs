@@ -259,6 +259,8 @@ try {
   await sleep(300);
   const sunState = await desktop.evaluate(() => ({ state: window.__XISHAN__.getState(), text: document.getElementById('sunTime').textContent }));
   check('日照滑杆更新到 16:30', near(sunState.state.hour, 16.5, 1e-6) && sunState.text === '16:30', sunState.text);
+  await desktop.screenshot({ path: path.join(screenshotsDir, '06-overview-1630.png') });
+  report.artifacts.push('docs/images/06-overview-1630.png');
   await desktop.evaluate(() => window.__XISHAN__.setHour(10.5));
   await sleep(150);
 

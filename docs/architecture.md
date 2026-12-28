@@ -66,6 +66,13 @@ src/data.js
 - `orbit`：OrbitControls；桌面初始距目标约 28 m；竖屏自动切到远机位（约 50 m、FOV 60），保证完整入画。
 - `tour`：8 个镜头带相机位置/注视点两端插值、FOV 切换、字幕与进度条；镜头间用 0.35 s 黑场切镜；最后一段不回黑，便于回到航拍定格。播放到 90 s 停止，再点即重播。
 
+### 全局光照（实时近似）
+
+- 环境间接光：`RoomEnvironment` 经 `PMREMGenerator` 预滤波后赋给 `scene.environment`，`environmentIntensity=0.30`；无外部 HDR 文件。
+- 补充天/地光：`HemisphereLight(0.42)` + `AmbientLight(0.08)`；主光为 3.7 强度的太阳 `DirectionalLight`，PCFSoft 2048 阴影。
+- 室内补光：7 盏暖色 `PointLight`（不投影）用于门厅、展厅、茶室、工坊、展售、WC；`ACESFilmicToneMapping`，exposure 1.02。
+- 这是实时近似方案，不是路径追踪/烘焙 GI；用于让室内外过渡可读。它与买方补充 L1 的逐条映射及预览图见 [lighting-preview.md](lighting-preview.md)。
+
 ### 日照
 
 - `getSunDirection(hour)` 是教学化轨迹：6 点/18 点为地平线附近，正午最高，方位由东到西；不是天文或日照分析。

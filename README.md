@@ -4,6 +4,8 @@
 
 以山谷茶园边一座 **222 m²、围绕 6×7 m 古樟庭院展开的社区访客中心**为对象：交付一套四件套基准题——原始需求、输入图纸与数据、可运行参考成品、带定量门槛的验收 rubric。当前仓库已经包含全部四部分，并附有本机实测记录。面积口径：22×12=264 m² 占地，减去 6×7=42 m² 庭院，建筑面积 222 m²。
 
+2026-12-28 买方补充已纳入：[docs/lighting-preview.md](docs/lighting-preview.md) 是先交的光照预览；[rubric.md](rubric.md) 第 6 节新增 L1–L4 全局光照/路径/材质/运行逐条是/否补充验收；原报价 8800 美分不变，按 1 天交付窗口执行。
+
 ![总览](docs/images/02-overview.png)
 
 > 题目、建筑、委托人、场地、图纸、贴图、文案均为原创虚构内容；不含真实项目、真实个人信息或第三方图片/模型/字体文件。
@@ -17,10 +19,11 @@
 | 1. 原始需求 | [brief.md](brief.md) | 三轮演进的任务书：空间任务 → 无障碍与材料 → 数字交付要求。 |
 | 2. 输入素材 | [input/README.md](input/README.md) | 总平面、首层平面、A–A 剖面、材料导则，另有 `design-data.json` 尺寸数据。 |
 | 3. 参考成品 | 本目录的 `index.html`、`src/`、`package.json` | 数据驱动的 Three.js 互动建筑漫游，含自由行走、总览、90 秒导览、日照、剖切、标注、移动端触摸。 |
-| 4. 验收 rubric | [rubric.md](rubric.md) | 必过门槛 + 100 分制 yes/no 条目，覆盖视觉、功能与定量结果。 |
+| 4. 验收 rubric | [rubric.md](rubric.md) | 必过门槛 + 100 分制 yes/no 条目，覆盖视觉、功能与定量结果；含 2026-12-28 买方补充 L1–L4（光照/路径/材质/运行，逐条是/否，必过补充项，不计入 100 分）。 |
 
 补充材料：
 
+- [docs/lighting-preview.md](docs/lighting-preview.md)：买方补充要求的光照预览入口与 L1–L4 对照；先交确认光照氛围，完整包同仓库可复验。
 - [docs/verification.md](docs/verification.md)：复现命令、实测结果、已知边界。
 - [docs/traceability.md](docs/traceability.md)：brief 条款 → 实现 → 测试 → 截图的逐条对应矩阵。
 - [docs/test-report.json](docs/test-report.json)：E2E 39 项检查的机器可读记录。
@@ -97,7 +100,7 @@ npm run check          # 测试 + 重新 build + E2E
 - **可交互的三维**：自由漫游有 AABB 碰撞、坡道高度函数、0.9 m 高差前后场地连续行走；总览用 OrbitControls；导览是带黑场切镜的 8 段镜头；日晷为教学化太阳轨迹（非日照分析）。
 - **剖切不是简单隐藏屋顶**：使用本地裁剪平面，只裁剪建筑材质；墙段与剖切面相交处生成切面盖板，避免“空心墙”破绽。玻璃、水面与景观保持不裁剪。
 - **规模控制**：静态网格按“材质 + 投射/接收阴影”合并（777 个原网格合成 39 组），实例化草/树/灌木；参考场景仅 **151 draw calls / 50,438 triangles**（1440×900，总览，未开标签/剖切）。
-- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 21 ms，随设备波动）。
+- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 19 ms，随设备波动）。
 - **真实走过的验收**：E2E 让浏览器按住 `Shift+W` 从 z=20.6 一直走到 z=-5.55（大厅北墙），确认坡道、月拱门、入口玻璃门、室内地坪与墙面碰撞形成连续可行路线；继续按键位置不再变化。这是按钮级截图之外的真实输入测试。
 
 更完整的空间/技术说明见 [docs/architecture.md](docs/architecture.md)。
@@ -114,7 +117,7 @@ npm run check          # 测试 + 重新 build + E2E
 | `npm run test:e2e` | **39/39 PASS** |
 | 控制台 error / 未捕获页面异常 / 外部网络请求 | 0 / 0 / 0 |
 | 到达点 → 大厅北墙真实按键行走 | z 20.60 → -5.55，随后被墙挡住 |
-| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，21 ms |
+| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，19 ms |
 | 渲染预算 | 151 draw calls；50,438 triangles；20 textures；几何缓存初始 90，切换过剖切后 133（切面盖板等延迟创建） |
 | 生产包体积 | JS 168.93 KB gzip + CSS 3.76 KB gzip（Vite 报告） |
 | 移动端 390×844 | 无横向溢出；触摸方向键与底部控制条不重叠；竖屏总览自动拉远 |
@@ -135,6 +138,12 @@ npm run check          # 测试 + 重新 build + E2E
 |---|---|---|
 | ![导览](docs/images/04-tour-gallery.png) | ![移动端](docs/images/05-mobile-walk.png) | ![移动端总览](docs/images/05b-mobile-orbit.png) |
 
+| 16:30 总览（光照预览） |
+|---|
+| ![16:30 总览](docs/images/06-overview-1630.png) |
+
+光照预览与买方 L1–L4 的逐条说明见 [docs/lighting-preview.md](docs/lighting-preview.md)。
+
 输入图纸（可在浏览器直接打开 SVG；PNG 为检查用预览）：
 
 | 总平面 | 首层平面 | A–A 剖面 |
@@ -151,7 +160,7 @@ npm run check          # 测试 + 重新 build + E2E
 |---|---|
 | 1. 四部分齐全，放一个目录/仓库 | 本仓库；目录见上方「四件套在哪里」。 |
 | 2. 参考成品能在干净环境启动、与需求逐条对应、达可交付水准 | `npm ci && npm run build && npm run preview`；`docs/verification.md`；`brief.md`；39 项 E2E；干净重装记录。 |
-| 3. rubric 对视觉、功能、定量结果均有可判定条目 | [rubric.md](rubric.md)：必过门槛 + 100 分 yes/no 条目 + 取证方法。 |
+| 3. rubric 对视觉、功能、定量结果均有可判定条目 | [rubric.md](rubric.md)：必过门槛 + 100 分 yes/no 条目 + 取证方法；含买方补充 L1–L4。 |
 | 4. 附素材来源与授权，覆盖训练并允许改写 | [SOURCES.md](SOURCES.md)、[ASSETS-LICENSE.md](ASSETS-LICENSE.md)；原创，CC BY 4.0 / MIT，允许 AI 训练、评测与改写。 |
 | 5. 属指定场景与题型，不与其他单重复 | 题目为建筑漫游、Visual Coding 3D 场景；原创“溪山访客中心”建筑与庭院，非模板拼贴，未复用其他单题面。 |
 
