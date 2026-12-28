@@ -1,5 +1,5 @@
 {
-  "runAt": "2026-12-23T19:54:13.118Z",
+  "runAt": "2026-12-28T11:55:44.184Z",
   "environment": {
     "node": "v24.14.0",
     "platform": "win32",
@@ -57,7 +57,7 @@
     {
       "name": "墙体碰撞有效（继续前进不再穿墙）",
       "pass": true,
-      "detail": "-5.552 → -5.552"
+      "detail": "-5.551 → -5.551"
     },
     {
       "name": "重置恢复南侧起点、默认日照与全部开关",
@@ -127,12 +127,12 @@
     {
       "name": "末帧点击重播可重新开始",
       "pass": true,
-      "detail": "elapsed=0.47"
+      "detail": "elapsed=0.41"
     },
     {
       "name": "6 个公共空间均可从南侧入口步行到达（0.12m 网格，0.26m 半径）",
       "pass": true,
-      "detail": "reached=6/6, 184ms"
+      "detail": "reached=6/6, 26ms"
     },
     {
       "name": "渲染预算：draw calls ≤ 260",
@@ -187,7 +187,7 @@
     {
       "name": "移动端方向键可驱动行走",
       "pass": true,
-      "detail": "20.60 → 18.49"
+      "detail": "20.60 → 18.57"
     },
     {
       "name": "桌面端无未捕获页面异常",
@@ -214,7 +214,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 44.7,
+      "fps": 215.7,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -236,17 +236,17 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 103,
+      "fps": 240,
       "walk": {
         "x": 1,
-        "z": -5.551599999999969,
+        "z": -5.551200000000085,
         "yaw": 0,
         "pitch": 0
       },
       "camera": [
         1,
         2.52,
-        -5.552
+        -5.551
       ],
       "fov": 55
     },
@@ -258,7 +258,7 @@
       "tourElapsed": 0,
       "tourPlaying": false,
       "tourShot": 0,
-      "fps": 60.5,
+      "fps": 240,
       "walk": {
         "x": 1,
         "z": 20.6,
@@ -274,7 +274,7 @@
     },
     "overview": {
       "ready": true,
-      "fps": 55.3,
+      "fps": 157,
       "calls": 151,
       "triangles": 50438,
       "geometries": 90,
@@ -314,7 +314,7 @@
         "tourElapsed": 45,
         "tourPlaying": false,
         "tourShot": 4,
-        "fps": 46.4,
+        "fps": 169.2,
         "walk": {
           "x": 1,
           "z": 20.6,
@@ -369,11 +369,11 @@
           "reachable": true
         }
       ],
-      "ms": 184
+      "ms": 26
     },
     "render": {
       "ready": true,
-      "fps": 47,
+      "fps": 180,
       "calls": 151,
       "triangles": 50438,
       "geometries": 133,
@@ -514,5 +514,5 @@
   "failed": 0,
   "total": 39,
   "ok": true,
-  "finishedAt": "2026-12-23T19:56:13.792Z"
+  "finishedAt": "2026-12-28T11:56:26.025Z"
 }

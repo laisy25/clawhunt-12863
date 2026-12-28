@@ -2,7 +2,7 @@
 
 **一道可直接运行、可复验的 Visual Coding 3D 场景（建筑漫游 · 专家）完整题面。**
 
-以山谷茶园边一座 **222 m²、围绕 6×7 m 古樟庭院展开的社区访客中心**为对象：交付一套四件套基准题——原始需求、输入图纸与数据、可运行参考成品、带定量门槛的验收 rubric。当前仓库已经包含全部四部分，并附有本机实测记录。
+以山谷茶园边一座 **222 m²、围绕 6×7 m 古樟庭院展开的社区访客中心**为对象：交付一套四件套基准题——原始需求、输入图纸与数据、可运行参考成品、带定量门槛的验收 rubric。当前仓库已经包含全部四部分，并附有本机实测记录。面积口径：22×12=264 m² 占地，减去 6×7=42 m² 庭院，建筑面积 222 m²。
 
 ![总览](docs/images/02-overview.png)
 
@@ -67,7 +67,7 @@ npm run test:e2e    # 39 个浏览器 E2E；需要先 npm run build，且本机�
 npm run check       # 上面两步 + 重新 build
 ```
 
-`test:e2e` 默认在 Windows 查找 Chrome，也读取 `CHROME_PATH` 环境变量；可改为 `/usr/bin/google-chrome` 等。脚本会启动临时 preview（4317 端口）、跑真实浏览器、生成 [docs/test-report.json](docs/test-report.json) 与 [docs/images/](docs/images/) 的截图。
+`test:e2e` 默认在 Windows 查找 Chrome，也读取 `CHROME_PATH` 环境变量；可改为 `/usr/bin/google-chrome` 等。脚本会启动临时 preview（4317 端口）、跑真实浏览器、生成 [docs/test-report.json](docs/test-report.json) 与 [docs/images/](docs/images/) 的截图。**若机器没有 Chrome/Chromium**：先安装 Google Chrome 或 Microsoft Edge（`playwright-core` 不会自动下载浏览器），再把 `CHROME_PATH` 设为可执行文件绝对路径。本项目默认的干净复验环境已在 Windows 11 + Node 24.14.0 + Chrome 159.0.8154.113 上实测；无本机浏览器的环境无法运行 E2E，但 `npm test` 与 `npm run build` 不受影响。
 
 不要求联网。运行时页面**不加载**任何外部图片、字体、CDN 或网络 API；所有几何与贴图在浏览器里由代码生成。
 
@@ -93,14 +93,14 @@ npm run check       # 上面两步 + 重新 build
 - **可交互的三维**：自由漫游有 AABB 碰撞、坡道高度函数、0.9 m 高差前后场地连续行走；总览用 OrbitControls；导览是带黑场切镜的 8 段镜头；日晷为教学化太阳轨迹（非日照分析）。
 - **剖切不是简单隐藏屋顶**：使用本地裁剪平面，只裁剪建筑材质；墙段与剖切面相交处生成切面盖板，避免“空心墙”破绽。玻璃、水面与景观保持不裁剪。
 - **规模控制**：静态网格按“材质 + 投射/接收阴影”合并（777 个原网格合成 39 组），实例化草/树/灌木；参考场景仅 **151 draw calls / 50,438 triangles**（1440×900，总览，未开标签/剖切）。
-- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 184 ms，随设备波动）。
+- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 26 ms，随设备波动）。
 - **真实走过的验收**：E2E 让浏览器按住 `Shift+W` 从 z=20.6 一直走到 z=-5.55（大厅北墙），确认坡道、月拱门、入口玻璃门、室内地坪与墙面碰撞形成连续可行路线；继续按键位置不再变化。这是按钮级截图之外的真实输入测试。
 
 更完整的空间/技术说明见 [docs/architecture.md](docs/architecture.md)。
 
 ---
 
-## 四、实测记录（2026-12-24，Asia/Shanghai）
+## 四、实测记录（2026-12-28，Asia/Shanghai）
 
 环境：Windows；Node 24.14.0；Google Chrome 159.0.8154.113；Headless + `--enable-unsafe-swiftshader`；生产构建。
 
@@ -110,7 +110,7 @@ npm run check       # 上面两步 + 重新 build
 | `npm run test:e2e` | **39/39 PASS** |
 | 控制台 error / 未捕获页面异常 / 外部网络请求 | 0 / 0 / 0 |
 | 到达点 → 大厅北墙真实按键行走 | z 20.60 → -5.55，随后被墙挡住 |
-| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，184 ms |
+| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，26 ms |
 | 渲染预算 | 151 draw calls；50,438 triangles；133 geometries；20 textures |
 | 生产包体积 | JS 168.63 KB gzip + CSS 3.56 KB gzip（Vite 报告） |
 | 移动端 390×844 | 无横向溢出；触摸方向键与底部控制条不重叠；竖屏总览自动拉远 |
@@ -151,7 +151,7 @@ npm run check       # 上面两步 + 重新 build
 
 ## 六、授权与一点边界
 
-- 代码：**MIT**（[LICENSE](LICENSE)）；文档、图纸、设计数据、渲染截图与题面：**CC BY 4.0**（[ASSETS-LICENSE.md](ASSETS-LICENSE.md)）。二者均允许 AI 模型训练、评测与改写；对外再分发时请保留来源说明。
+- 代码：**MIT**（[LICENSE](LICENSE)）；文档、图纸、设计数据、渲染截图与题面：**CC BY 4.0**（[ASSETS-LICENSE.md](ASSETS-LICENSE.md)）。二者均允许 AI 模型训练、评测与改写；对外再分发时请保留来源说明。包内 [NOTICE](NOTICE) 给出建议署名与许可范围。
 - 未随仓库分发字体文件；页面用 `Songti SC / SimSun / Microsoft YaHei / Segoe UI` 等系统字体栈。截图中包含这些字体的字形栅格，但字形本身不在本项目授权范围内。
 - 运行依赖：Three.js 0.180（MIT）、Vite 7.1（MIT）、Playwright-core 1.56（Apache-2.0，开发/测试用）。详见 [SOURCES.md](SOURCES.md)。
 - 这是“建筑漫游 Visual Coding 题面 + 参考实现”，不是施工图、结构/机电设计或专业日照报告。所有空间坐标为原创设定；替换为真实项目前需另行复核规范与场地条件。

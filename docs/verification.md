@@ -1,6 +1,6 @@
 # 验证记录
 
-记录时间：2026-12-24（Asia/Shanghai）
+记录时间：2026-12-28（Asia/Shanghai）
 版本：v1.0（对应根目录 `package.json` 中 `xishan-visitor-centre-reference@1.0.0`）
 
 ## 1. 环境
@@ -17,14 +17,14 @@
 ## 2. 复现步骤（本次实际执行）
 
 ```powershell
-# 清空 dist 后，按锁文件重装依赖
-npm ci --no-audit --no-fund          # added 16 packages in 6s
-npm run build                        # built in 11.10s（冷构建）
+npm ci --no-audit --no-fund          # added 16 packages in 15s
 npm test                             # 9 tests, 9 pass
+npm run build                        # built in 1.71s
+npm run sample:test                  # 13 checks, 13 pass（独立能力样例）
 npm run test:e2e                     # 39 checks, 39 pass
 ```
 
-第一次干净的 E2E 会自行启动 Vite preview（临时端口 4317），测试结束后关闭；不需要保留另一个常驻服务。
+本节是本次最终交付树的复验记录。E2E 会自行启动 Vite preview（临时端口 4317），测试结束后关闭；不需要保留另一个常驻服务。
 
 - 单元测试：`tests/geometry.test.js`，Node 内置 test runner。
 - 浏览器 E2E：`scripts/e2e.mjs`，Playwright-core + 本机 Chrome；截图写入 `docs/images/`，报告写入 `docs/test-report.json`。
@@ -36,11 +36,12 @@ npm run test:e2e                     # 39 checks, 39 pass
 |---|---|
 | `npm test` | 9 / 9 PASS |
 | `npm run test:e2e` | 39 / 39 PASS |
+| `npm run sample:test` | 13 / 13 PASS（能力附件，不进入本单验收） |
 | 控制台 error 级消息 | 0 |
 | 未捕获页面异常（桌面 + 移动） | 0 |
 | 运行时外部网络请求 | 0 |
 | `E2E` 报告 `ok` | `true` |
-| 报告时间 | 2026-12-23T19:54:13Z（本机 2026-12-24 03:54 +08:00） |
+| 报告时间 | 2026-12-28T11:55:44Z（本机 2026-12-28 19:55 +08:00） |
 
 ### 3.1 单元测试（9 项）
 
@@ -64,10 +65,10 @@ npm run test:e2e                     # 39 checks, 39 pass
 - **剖切**：开启时 `capsVisible=true`、37 个建筑材质挂载裁剪平面；关闭恢复。
 - **日照**：滑杆设为 16.5，状态 `hour=16.5`，界面时间“16:30”。
 - **90 秒导览**：入场自动播放；0:45 位于第 5 段“主题展厅”，时间“0:45 / 1:30”；89.9 s 为第 8 段“山谷剖面”；播放到 90 s 停止并出现“重播”；点击后从头播放；结束时时间戳停在 90。
-- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 184 ms。
+- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 26 ms。
 - **渲染预算**：151 draw calls（门槛 260/300）；50,438 triangles（门槛 150k）；133 geometries；20 textures；39 组合并、合并 777/794 个网格。
 - **无外部依赖**：请求均同源；无 CDN、在线字体或远程 API。
-- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.49；总览自动采用 FOV 60、机位 (28, 21, 38)。
+- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.57；总览自动采用 FOV 60、机位 (28, 21, 38)。
 - **错误检查**：桌面/移动端 `pageerror` 0；控制台 error 0。
 
 完整 39 条检查名称、每条结果与诊断指标见 [test-report.json](test-report.json)。关键字段：`ok=true`、`passed=39`、`failed=0`、`metrics.render.calls=151`、`metrics.reachability.reached=6`。
@@ -151,7 +152,7 @@ npm run test:e2e                     # 39 checks, 39 pass
 npm run sample:test       # 自行启动临时 Vite dev 服务与 Chrome
 ```
 
-结果（2026-12-24，Node 24.14.0，Chrome 159.0.8154.113，Headless + SwiftShader）：
+结果（2026-12-28，Node 24.14.0，Chrome 159.0.8154.113，Headless + SwiftShader）：
 
 | 检查 | 结果 |
 |---|---|

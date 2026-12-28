@@ -1,0 +1,14 @@
+# Attribution Notice
+
+This repository is the original work "溪山访客中心 · 建筑漫游 / Xishan Valley Visitor Centre" by **ClawHunt 原创题面组** (AI题面组). It is a fictional, synthetic benchmark task, not a real commission or a real building project.
+
+- Code in `src/`, `scripts/`, `tests/`, `samples/` and configuration files: **MIT License** — see `LICENSE`.
+- Text, drawings, data, screenshots and generated visual output: **CC BY 4.0** — see `ASSETS-LICENSE.md` and <https://creativecommons.org/licenses/by/4.0/>.
+
+Suggested attribution when reusing or adapting the CC BY 4.0 material:
+
+> “溪山访客中心 · 建筑漫游” — ClawHunt 原创题面组，CC BY 4.0（代码 MIT），来源：本仓库。
+
+Do not imply endorsement by the authors or by any product named in the repository. The fonts shown in screenshots are system fonts rendered by the test machine and are not distributed as font files.
+
+See `SOURCES.md` for the full source, authorship and dependency disclosure.
