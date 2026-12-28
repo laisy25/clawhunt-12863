@@ -56,7 +56,7 @@ src/data.js
 - 所有贴图用 Canvas 程序化绘制，固定种子：抹灰、夯土、青石、混凝土、水磨石、白橡、白橡地板、钛锌、种植屋面、碎石、草、树皮、瓷砖、铜牌、两幅原创抽象画、展览海报、水面法线。
 - 无外部图片/模型/字体文件；CSS 只用系统字体族。
 - 三类循环：程序化材质 → 贴图 → 材质；`MeshStandardMaterial` 为绝大多数，玻璃/水为 `MeshPhysicalMaterial`。
-- 剖切通过 `material.clippingPlanes` 只作用于建筑材质（37 个），景观、水、树不裁；标签是 CSS2D，也不裁。
+- 剖切通过 `material.clippingPlanes` 只作用于建筑材质（36 个），景观、水、树不裁；切面盖板使用独立材质，**不参与裁剪**，否则盖板顶面会被自身裁剪面切出噪点。标注由 CSS2D 编号锚点 + 左侧 HTML 清单组成，两者都不参与裁剪。
 
 ## 5. 交互与状态
 
@@ -75,7 +75,7 @@ src/data.js
 ### 剖切与标注
 
 - 剖切面：`new Plane((0,-1,0), 0.9+1.35)`；建筑材质组统一挂/摘该平面，盖板组 `visible` 同步。
-- 标注：`CSS2DObject` 8 个，位置来自 `LABELS`；默认 `group.visible=false`，打开后才被 CSS2DRenderer 接入 DOM 并显示。
+- 标注：8 个 `CSS2DObject` 只画编号圆点（空间锚点，默认 `group.visible=false`）；名称与关键数据放在左侧固定的 HTML 清单里，清单与编号一一对应。这样无论总览机位如何，8 条标注都不会互相遮挡；默认标注关闭，打开后 DOM 数量与锚点数量均为 8。
 
 ### 状态与接口
 
@@ -86,7 +86,7 @@ src/data.js
 
 - 场景装配完成后调用 `mergeStaticGeometry()`：按材质 UUID + castShadow/receiveShadow 分组，合并 794 个候选中的 777 个；跳过透明/玻璃/水、实例化网格、CSS2D、剖切盖板、着色器材质。
 - 把原几何转为非索引、统一 position/normal/uv 三属性、应用世界矩阵，然后 `mergeGeometries`；最后释放临时几何与原网格几何。
-- 结果（1440×900，总览，未开标签/剖切）：151 draw calls、50,438 triangles、133 geometries、20 textures。
+- 结果（1440×900，总览，未开标签/剖切）：151 draw calls、50,438 triangles、20 textures；geometry 缓存初始 90，切换过剖切后为 133（切面盖板、裁剪材质缓存等延迟创建），draw calls 与三角面同量级。
 - 透明对象仍各自绘制（16 个玻璃片 + 水面），不参与合并不是疏漏，而是保留透明排序与剖切时的材质语义。
 - 纯运行时：初始化后不发起网络请求；不加载字体/图片；所有资源随构建产物本地提供。
 

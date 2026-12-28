@@ -62,12 +62,16 @@ npm run dev
 测试：
 
 ```powershell
-npm test            # 9 个纯数据/规范测试
-npm run test:e2e    # 39 个浏览器 E2E；需要先 npm run build，且本机有 Chrome/Chromium
-npm run check       # 上面两步 + 重新 build
+npm test               # 9 个纯数据/规范测试
+npm run test:e2e       # 39 个浏览器 E2E；需要先 npm run build，且本机有 Chrome/Chromium
+npm run sample:test    # 能力附件 13 项自检（非本单验收）
+npm run verify:manifest # 核对 MANIFEST.sha256
+npm run check          # 测试 + 重新 build + E2E
 ```
 
 `test:e2e` 默认在 Windows 查找 Chrome，也读取 `CHROME_PATH` 环境变量；可改为 `/usr/bin/google-chrome` 等。脚本会启动临时 preview（4317 端口）、跑真实浏览器、生成 [docs/test-report.json](docs/test-report.json) 与 [docs/images/](docs/images/) 的截图。**若机器没有 Chrome/Chromium**：先安装 Google Chrome 或 Microsoft Edge（`playwright-core` 不会自动下载浏览器），再把 `CHROME_PATH` 设为可执行文件绝对路径。本项目默认的干净复验环境已在 Windows 11 + Node 24.14.0 + Chrome 159.0.8154.113 上实测；无本机浏览器的环境无法运行 E2E，但 `npm test` 与 `npm run build` 不受影响。
+
+核对文件哈希：`npm run verify:manifest`。仓库通过 `.gitattributes` 固定文本文档的 LF 行尾，因此 Windows 默认 `core.autocrlf=true` 检出后 `MANIFEST.sha256` 仍可校验。注意 `MANIFEST` 不包含自身，且只覆盖仓库中提交的文件（不含 `node_modules/`、`dist/`、`.git/`）。
 
 不要求联网。运行时页面**不加载**任何外部图片、字体、CDN 或网络 API；所有几何与贴图在浏览器里由代码生成。
 
@@ -79,7 +83,7 @@ npm run check       # 上面两步 + 重新 build
 | 总览 | 拖动旋转、滚轮/双指缩放；总览是独立机位，不破坏漫游位姿 |
 | 导览 | 自动播放 8 段共 90 秒的字幕导览；可暂停/继续/重播，支持 `tourSeek` 自检 |
 | 日照 | 滑杆 07:00–18:00，默认 10:30；太阳方位、色温、阴影同步变化 |
-| 标注 | 开关 8 个空间/构件标注（CSS2D） |
+| 标注 | 开关 8 个空间/构件标注：3D 编号锚点 + 左侧固定标注清单（名称与关键数据），任意视角下清单不互相遮挡 |
 | 剖切 | 在室内完成面以上 1.35 m 处水平剖切，隐藏屋面与墙身上部，并显示切面盖板 |
 | 重置 | 回到南侧入口、10:30、关闭标注与剖切 |
 
@@ -93,7 +97,7 @@ npm run check       # 上面两步 + 重新 build
 - **可交互的三维**：自由漫游有 AABB 碰撞、坡道高度函数、0.9 m 高差前后场地连续行走；总览用 OrbitControls；导览是带黑场切镜的 8 段镜头；日晷为教学化太阳轨迹（非日照分析）。
 - **剖切不是简单隐藏屋顶**：使用本地裁剪平面，只裁剪建筑材质；墙段与剖切面相交处生成切面盖板，避免“空心墙”破绽。玻璃、水面与景观保持不裁剪。
 - **规模控制**：静态网格按“材质 + 投射/接收阴影”合并（777 个原网格合成 39 组），实例化草/树/灌木；参考场景仅 **151 draw calls / 50,438 triangles**（1440×900，总览，未开标签/剖切）。
-- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 26 ms，随设备波动）。
+- **自检接口**：`window.__XISHAN__` 暴露只读状态与确定性操作；`reachability()` 在 0.12 m 网格上以 0.26 m 玩家半径做 4 邻域 BFS，验证 6 个公共空间均可从南侧入口到达（当前 6/6；本次测试 21 ms，随设备波动）。
 - **真实走过的验收**：E2E 让浏览器按住 `Shift+W` 从 z=20.6 一直走到 z=-5.55（大厅北墙），确认坡道、月拱门、入口玻璃门、室内地坪与墙面碰撞形成连续可行路线；继续按键位置不再变化。这是按钮级截图之外的真实输入测试。
 
 更完整的空间/技术说明见 [docs/architecture.md](docs/architecture.md)。
@@ -110,12 +114,16 @@ npm run check       # 上面两步 + 重新 build
 | `npm run test:e2e` | **39/39 PASS** |
 | 控制台 error / 未捕获页面异常 / 外部网络请求 | 0 / 0 / 0 |
 | 到达点 → 大厅北墙真实按键行走 | z 20.60 → -5.55，随后被墙挡住 |
-| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，26 ms |
-| 渲染预算 | 151 draw calls；50,438 triangles；133 geometries；20 textures |
-| 生产包体积 | JS 168.63 KB gzip + CSS 3.56 KB gzip（Vite 报告） |
+| 6 个公共空间可达性 BFS | 6/6，0.12 m 网格，0.26 m 半径，21 ms |
+| 渲染预算 | 151 draw calls；50,438 triangles；20 textures；几何缓存初始 90，切换过剖切后 133（切面盖板等延迟创建） |
+| 生产包体积 | JS 168.93 KB gzip + CSS 3.76 KB gzip（Vite 报告） |
 | 移动端 390×844 | 无横向溢出；触摸方向键与底部控制条不重叠；竖屏总览自动拉远 |
 | 导览 0:45 / 1:30 的段落与时长 | 第 5 段「主题展厅」；总长 90 秒，末帧 0:00 重播按钮 |
 | 独立能力样例「半亩茶亭」自检 | **13/13 PASS**；143 draw calls / 7,250 triangles；0 外部请求（samples/tea-pavilion/test-report.json） |
+
+### 统计口径与读取方法
+
+在页面控制台执行 `window.__XISHAN__.diagnostics()` 读取引擎统计与碰撞体/标签/材质计数；`window.__XISHAN__.getState()` 读取模式、日照、导览时间与相机位置。draw calls / triangles / geometries / textures 取自 Three.js `renderer.info`，CSS2D/HTML 标注不计入 WebGL draw call。默认总览初始为 151 calls / 50,438 triangles / 90 geometries；切过一次剖切后，切面盖板等几何进入缓存，geometries 变为 133，draw calls 与三角面保持同一量级。E2E 报告保留“初始总览”和“切换后诊断”两个时点，避免把缓存后数字写成初始值。
 
 截图：
 

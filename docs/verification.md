@@ -17,11 +17,12 @@
 ## 2. 复现步骤（本次实际执行）
 
 ```powershell
-npm ci --no-audit --no-fund          # added 16 packages in 15s
+npm ci --no-audit --no-fund          # added 16 packages in 7s
 npm test                             # 9 tests, 9 pass
-npm run build                        # built in 1.71s
+npm run build                        # built in 1.38s
 npm run sample:test                  # 13 checks, 13 pass（独立能力样例）
 npm run test:e2e                     # 39 checks, 39 pass
+npm run verify:manifest              # 56/56 files matched
 ```
 
 本节是本次最终交付树的复验记录。E2E 会自行启动 Vite preview（临时端口 4317），测试结束后关闭；不需要保留另一个常驻服务。
@@ -37,11 +38,12 @@ npm run test:e2e                     # 39 checks, 39 pass
 | `npm test` | 9 / 9 PASS |
 | `npm run test:e2e` | 39 / 39 PASS |
 | `npm run sample:test` | 13 / 13 PASS（能力附件，不进入本单验收） |
+| `npm run verify:manifest` | 56 / 56 文件哈希匹配 |
 | 控制台 error 级消息 | 0 |
 | 未捕获页面异常（桌面 + 移动） | 0 |
 | 运行时外部网络请求 | 0 |
 | `E2E` 报告 `ok` | `true` |
-| 报告时间 | 2026-12-28T11:55:44Z（本机 2026-12-28 19:55 +08:00） |
+| 报告时间 | 2026-12-28T12:45:24Z（本机 2026-12-28 20:45 +08:00） |
 
 ### 3.1 单元测试（9 项）
 
@@ -61,14 +63,14 @@ npm run test:e2e                     # 39 checks, 39 pass
 - **真实键盘行走**：`Shift+W` 持续 6.8 s，从 (1, 20.6) 走到 (1, −5.55)，相机高度 2.52 m；继续 0.8 s 位置不再变化（墙体阻挡）。这验证了坡道、月拱门、入口净口、门厅地坪与北墙碰撞的连续性。
 - **鼠标视角**：拖动 120 px，yaw 从 0 变到 −0.384。
 - **总览**：模式切换成功；滚轮缩放使相机距离 28.71 → 20.05；轨道模式不污染漫游位姿。
-- **标注**：开启后 CSS2D 层可见标签 8 个，关闭后状态为 false。
-- **剖切**：开启时 `capsVisible=true`、37 个建筑材质挂载裁剪平面；关闭恢复。
+- **标注**：开启后左侧固定清单显示 8 条（名称与关键数据），3D 编号锚点 8 个；清单 DOM 包围盒两两重叠数为 0；关闭后状态为 false。3D 锚点不与 3D 文本盒混排，避免投影重叠。
+- **剖切**：开启时 `capsVisible=true`、36 个建筑材质挂载裁剪平面，切面盖板材质不参与裁剪（`sectionCapClipped=0`）；墙顶盖板连续，关闭恢复。
 - **日照**：滑杆设为 16.5，状态 `hour=16.5`，界面时间“16:30”。
 - **90 秒导览**：入场自动播放；0:45 位于第 5 段“主题展厅”，时间“0:45 / 1:30”；89.9 s 为第 8 段“山谷剖面”；播放到 90 s 停止并出现“重播”；点击后从头播放；结束时时间戳停在 90。
-- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 26 ms。
-- **渲染预算**：151 draw calls（门槛 260/300）；50,438 triangles（门槛 150k）；133 geometries；20 textures；39 组合并、合并 777/794 个网格。
+- **可达性 BFS**：`window.__XISHAN__.reachability()` 以 0.12 m 网格、0.26 m 玩家半径检查 6 个公共空间，结果 6/6，耗时 21 ms。
+- **渲染预算**：151 draw calls（门槛 260/300）；50,438 triangles（门槛 150k）；20 textures；初始总览 geometries 90，开过剖切后为 133（切面盖板等延迟创建）；39 组合并、合并 777/794 个网格。
 - **无外部依赖**：请求均同源；无 CDN、在线字体或远程 API。
-- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.57；总览自动采用 FOV 60、机位 (28, 21, 38)。
+- **移动端**：390×844 下 `scrollWidth=390`；四向触摸键显示；触摸键底 738 px < 控制条顶 749 px；顶部模式与数据按钮在视口内；触摸方向键按下 0.8 s 使 z 从 20.60 → 18.55；总览自动采用 FOV 60、机位 (28, 21, 38)。
 - **错误检查**：桌面/移动端 `pageerror` 0；控制台 error 0。
 
 完整 39 条检查名称、每条结果与诊断指标见 [test-report.json](test-report.json)。关键字段：`ok=true`、`passed=39`、`failed=0`、`metrics.render.calls=151`、`metrics.reachability.reached=6`。
@@ -79,11 +81,11 @@ npm run test:e2e                     # 39 checks, 39 pass
 
 | 产物 | 原始 | gzip |
 |---|---:|---:|
-| `dist/assets/index-*.js` | 627.85 kB | **168.63 kB** |
-| `dist/assets/index-*.css` | 12.97 kB | **3.56 kB** |
+| `dist/assets/index-*.js` | 628.94 kB | **168.93 kB** |
+| `dist/assets/index-*.css` | 14.24 kB | **3.76 kB** |
 | `dist/index.html` | 5.91 kB | 2.29 kB |
 
-初始 JS+CSS gzip 合计约 **172.2 kB**，低于 350 KB 的预算。bundle 内已包含 Three.js 与程序化场景代码；运行时不再下载。
+初始 JS+CSS gzip 合计约 **172.7 kB**，低于 350 KB 的预算。bundle 内已包含 Three.js 与程序化场景代码；运行时不再下载。
 
 ## 5. 截图与固定机位
 
@@ -91,8 +93,8 @@ npm run test:e2e                     # 39 checks, 39 pass
 |---|---|
 | [01-walk-arrival.png](images/01-walk-arrival.png) | 自由漫游，南侧起点，默认 10:30 |
 | [02-overview.png](images/02-overview.png) | 总览初始机位，默认 10:30，未开标签/剖切 |
-| [02b-overview-labels.png](images/02b-overview-labels.png) | 同上，开启 8 个标注 |
-| [03-section.png](images/03-section.png) | 总览，水平剖切 1.35 m（室内完成面以上） |
+| [02b-overview-labels.png](images/02b-overview-labels.png) | 同上，开启 8 个标注：3D 编号点 + 左侧清单 |
+| [03-section.png](images/03-section.png) | 总览，水平剖切 1.35 m（室内完成面以上），墙顶盖板不参与裁剪 |
 | [04-tour-gallery.png](images/04-tour-gallery.png) | 导览 0:45 第 5 段“主题展厅” |
 | [05-mobile-walk.png](images/05-mobile-walk.png) | 390×844 移动端自由漫游 |
 | [05b-mobile-orbit.png](images/05b-mobile-orbit.png) | 390×844 移动端总览 |

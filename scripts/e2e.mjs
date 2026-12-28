@@ -202,12 +202,33 @@ try {
   // ——— 标注 ———
   await desktop.click('#labelToggle');
   await sleep(300);
-  const labelState = await desktop.evaluate(() => ({
-    state: window.__XISHAN__.getState(),
-    visibleLabels: [...document.querySelectorAll('.label3d')].filter((el) => getComputedStyle(el).display !== 'none').length,
-    diag: window.__XISHAN__.diagnostics(),
-  }));
-  check('标注开关显示 8 个空间标注', labelState.state.labels === true && labelState.visibleLabels === 8 && labelState.diag.labelsVisible === true, `visible=${labelState.visibleLabels}`);
+  const labelState = await desktop.evaluate(() => {
+    const items = [...document.querySelectorAll('#labelPanel .label3d')].map((el) => {
+      const r = el.getBoundingClientRect();
+      return { x: r.x, y: r.y, right: r.right, bottom: r.bottom, display: getComputedStyle(el).display };
+    });
+    let overlaps = 0;
+    for (let i = 0; i < items.length; i++) {
+      for (let j = i + 1; j < items.length; j++) {
+        const a = items[i];
+        const b = items[j];
+        if (Math.min(a.right, b.right) > Math.max(a.x, b.x) && Math.min(a.bottom, b.bottom) > Math.max(a.y, b.y)) overlaps++;
+      }
+    }
+    return {
+      state: window.__XISHAN__.getState(),
+      labels: items.filter((el) => el.display !== 'none').length,
+      overlaps,
+      pins: [...document.querySelectorAll('.label-pin')].filter((el) => getComputedStyle(el).display !== 'none').length,
+      panelVisible: !document.getElementById('labelPanel').hidden,
+      diag: window.__XISHAN__.diagnostics(),
+    };
+  });
+  check(
+    '标注开关显示 8 个空间标注且清单互不重叠',
+    labelState.state.labels === true && labelState.panelVisible === true && labelState.labels === 8 && labelState.pins === 8 && labelState.overlaps === 0 && labelState.diag.labelsVisible === true,
+    `visible=${labelState.labels}, pins=${labelState.pins}, overlaps=${labelState.overlaps}`,
+  );
   await desktop.screenshot({ path: path.join(screenshotsDir, '02b-overview-labels.png') });
   report.artifacts.push('docs/images/02b-overview-labels.png');
   await desktop.click('#labelToggle');
@@ -219,9 +240,9 @@ try {
   await sleep(500);
   const sectionState = await desktop.evaluate(() => ({ state: window.__XISHAN__.getState(), diag: window.__XISHAN__.diagnostics() }));
   check(
-    '剖切模式关闭墙体上部/屋面并显示切面盖板',
-    sectionState.state.section === true && sectionState.diag.capsVisible === true && sectionState.diag.clippedMaterials > 20,
-    `clipped=${sectionState.diag.clippedMaterials}`,
+    '剖切模式关闭墙体上部/屋面并显示切面盖板（盖板不参与裁剪）',
+    sectionState.state.section === true && sectionState.diag.capsVisible === true && sectionState.diag.clippedMaterials > 20 && sectionState.diag.sectionCapClipped === 0,
+    `clipped=${sectionState.diag.clippedMaterials}, capClipped=${sectionState.diag.sectionCapClipped}`,
   );
   await desktop.screenshot({ path: path.join(screenshotsDir, '03-section.png') });
   report.artifacts.push('docs/images/03-section.png');

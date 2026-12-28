@@ -81,7 +81,8 @@ function createMaterials(tex) {
     art2: addB(std({ map: tex.art2, roughness: 0.82 })),
     poster: addB(std({ map: tex.poster, roughness: 0.86 })),
     plaque: addB(std({ map: tex.plaque, roughness: 0.5, metalness: 0.25 })),
-    sectionCap: addB(std({ color: 0xc8bca8, roughness: 1.0 })),
+    // 切面盖板不参与裁剪：它本身要盖住被裁掉的那一层墙顶，若挂裁剪面会反过来被切出噪点。
+    sectionCap: addL(std({ color: 0xc8bca8, roughness: 1.0 })),
 
     // ——— 景观材质（不参与剖切）———
     grass: addL(std({ map: tex.grass, roughness: 1.0, color: 0xd7ddc6 })),
@@ -1669,14 +1670,12 @@ export function buildWorld({ scene, renderer }) {
   labelsGroup.name = 'labels';
   labelsGroup.visible = false;
   root.add(labelsGroup);
-  for (const label of LABELS) {
+  for (const [index, label] of LABELS.entries()) {
+    // 空间锚点只放编号；名称与关键数据由左侧固定清单承载，彻底避免大标签互相遮挡。
     const el = document.createElement('div');
-    el.className = 'label3d';
-    const strong = document.createElement('strong');
-    strong.textContent = label.text;
-    const span = document.createElement('span');
-    span.textContent = label.sub;
-    el.append(strong, span);
+    el.className = 'label-pin';
+    el.textContent = String(index + 1).padStart(2, '0');
+    el.setAttribute('aria-hidden', 'true');
     const obj = new CSS2DObject(el);
     obj.position.set(label.pos[0], label.pos[1], label.pos[2]);
     obj.name = `label-${label.id}`;

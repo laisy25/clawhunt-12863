@@ -17,6 +17,7 @@
     "drawings": "node scripts/generate-drawings.mjs",
     "sample:dev": "vite --config samples/tea-pavilion/vite.config.js",
     "sample:test": "node samples/tea-pavilion/test.mjs",
+    "verify:manifest": "node scripts/verify-manifest.mjs",
     "check": "npm run test && npm run build && npm run test:e2e"
   },
   "dependencies": {

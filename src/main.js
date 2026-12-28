@@ -11,6 +11,7 @@ import {
   LIGHTING,
   SITE,
   LEVELS,
+  LABELS,
 } from './data.js';
 import { buildWorld, floorHeightAt, getSunDirection } from './scene.js';
 import { clamp, smoothstep, formatClock, formatSeconds } from './util.js';
@@ -110,6 +111,43 @@ const infoClose = document.getElementById('infoClose');
 const touchPad = document.getElementById('touchPad');
 const fadeEl = document.getElementById('fade');
 
+/* 左侧固定标注清单：与 3D 编号点一一对应，不依赖投影重叠，任何视角都能读。 */
+const labelPanel = document.createElement('aside');
+labelPanel.id = 'labelPanel';
+labelPanel.className = 'label-panel';
+labelPanel.hidden = true;
+labelPanel.setAttribute('aria-label', '空间标注');
+{
+  const head = document.createElement('div');
+  head.className = 'label-panel-head';
+  const headTitle = document.createElement('span');
+  headTitle.textContent = '空间标注';
+  const headCount = document.createElement('span');
+  headCount.textContent = `${LABELS.length} 项`;
+  head.append(headTitle, headCount);
+  const list = document.createElement('ol');
+  list.className = 'label-list';
+  LABELS.forEach((label, i) => {
+    const item = document.createElement('li');
+    item.className = 'label3d';
+    const num = document.createElement('span');
+    num.className = 'label-num';
+    num.textContent = String(i + 1).padStart(2, '0');
+    const body = document.createElement('span');
+    body.className = 'label-body';
+    const name = document.createElement('strong');
+    name.textContent = label.text;
+    const sub = document.createElement('small');
+    sub.textContent = label.sub;
+    body.append(name, sub);
+    item.append(num, body);
+    list.append(item);
+  });
+  labelPanel.append(head, list);
+}
+document.getElementById('hud').appendChild(labelPanel);
+labelToggle.setAttribute('aria-controls', 'labelPanel');
+
 /* ————————————————————————————————————————————————
  * 剖切与标签
  * ———————————————————————————————————————————————— */
@@ -132,8 +170,10 @@ function setSection(on) {
 function setLabels(on) {
   state.labels = !!on;
   world.labelsGroup.visible = state.labels;
+  labelPanel.hidden = !state.labels;
   labelToggle.setAttribute('aria-pressed', String(state.labels));
   labelToggle.textContent = state.labels ? '收起标注' : '标注';
+  if (state.labels && window.innerWidth <= 860) setInfoOpen(false);
 }
 
 /* ————————————————————————————————————————————————
@@ -457,6 +497,7 @@ for (const btn of touchPad.querySelectorAll('[data-move]')) {
 
 function setInfoOpen(open) {
   state.infoOpen = !!open;
+  if (state.infoOpen && window.innerWidth <= 860 && state.labels) setLabels(false);
   infoPanel.classList.toggle('is-open', state.infoOpen);
   infoToggle.setAttribute('aria-expanded', String(state.infoOpen));
 }
@@ -684,6 +725,7 @@ window.__XISHAN__ = {
       labelsVisible: world.labelsGroup.visible,
       capsVisible: world.capsGroup.visible,
       clippedMaterials: world.mats.building.filter((m) => m.clippingPlanes && m.clippingPlanes.length > 0).length,
+      sectionCapClipped: world.mats.sectionCap.clippingPlanes?.length || 0,
       pointLights: world.lights.length,
       camera: camera.position.toArray(),
       cameraFov: camera.fov,

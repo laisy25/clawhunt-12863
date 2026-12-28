@@ -56,7 +56,7 @@ test('公共房间全部在首层，且没有缺项', () => {
   }
   const wc = ROOMS.find((r) => r.id === 'wc');
   assert.equal(wc.area, 10);
-  assert.ok((wc.xMax - wc.xMin) >= 1.5 + 0.24 && (wc.zMax - wc.zMin) >= 1.5 + 0.24, '卫生间应容得下 1.5m 回转圆');
+  assert.ok((wc.xMax - wc.xMin) >= 1.5 + 0.24 && (wc.zMax - wc.zMin) >= 1.5 + 0.24, '卫生间轴线净尺寸应容纳 1.5m 回转圆（洁具净空不在本断言内）');
 });
 
 test('墙洞都落在墙内，洞高不超过墙高，且同墙不重叠', () => {
